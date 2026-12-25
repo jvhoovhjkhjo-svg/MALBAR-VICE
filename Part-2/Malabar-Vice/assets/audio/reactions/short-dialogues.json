@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "crash",
+    "text": "അയ്യോ!",
+    "url": "./assets/audio/reactions/short-ayyo.mp3"
+  },
+  {
+    "kind": "bump",
+    "text": "ലൈസൻസ് ഉണ്ടോ നിനക്ക്?",
+    "url": "./assets/audio/reactions/short-license.mp3"
+  },
+  {
+    "kind": "bump",
+    "text": "ഇൻഷുറൻസ് ആര് തരും?",
+    "url": "./assets/audio/reactions/short-insurance.mp3"
+  },
+  {
+    "kind": "bump",
+    "text": "നോക്കി വണ്ടി ഓടിക്കെടാ!",
+    "url": "./assets/audio/reactions/short-drive.mp3"
+  },
+  {
+    "kind": "honk",
+    "text": "കുറച്ച് മാറി നിൽക്കണേ!",
+    "url": "./assets/audio/reactions/short-honk.mp3"
+  },
+  {
+    "kind": "hijack",
+    "text": "എയ്! എന്റെ വണ്ടി!",
+    "url": "./assets/audio/reactions/short-hijack.mp3"
+  }
+]

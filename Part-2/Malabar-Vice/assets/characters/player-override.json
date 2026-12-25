@@ -1,0 +1,6 @@
+{
+  "enabled": false,
+  "version": "cali-hero-original-v1",
+  "url": "./assets/models/CALI HERO.glb",
+  "notes": "Untouched CALI HERO is already integrated through separate native GPU rig buffers. No embedded skeleton in original GLB. Do not feed this unrigged source to the optional embedded-animation importer."
+}

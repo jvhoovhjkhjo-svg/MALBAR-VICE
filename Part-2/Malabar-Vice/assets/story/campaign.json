@@ -1,0 +1,694 @@
+{
+  "version": 2,
+  "missions": [
+    {
+      "id": 1,
+      "act": 1,
+      "name": "First Bus Back",
+      "playable": true,
+      "status": "playable",
+      "reward": 1000,
+      "brief": "Home at last. Shabeer has news from the Beypore yard.",
+      "steps": [
+        {
+          "kind": "Meet",
+          "label": "Talk to Shabeer inside Home",
+          "x": -501,
+          "z": -81.3,
+          "actor": 0
+        },
+        {
+          "kind": "Reach",
+          "label": "Meet the yard crew at Beypore",
+          "x": -238,
+          "z": -796,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "act": 1,
+      "name": "Tea & Promises",
+      "playable": true,
+      "status": "playable",
+      "reward": 1150,
+      "brief": "A hot flask of Sulaimani is a small promise worth keeping.",
+      "steps": [
+        {
+          "kind": "Meet",
+          "label": "Ask Ammu about the tea delivery",
+          "x": -515,
+          "z": -705,
+          "actor": 4
+        },
+        {
+          "kind": "Reach",
+          "label": "Collect the tea carrier from the stall",
+          "x": -512,
+          "z": -706,
+          "actor": -1
+        },
+        {
+          "kind": "Deliver",
+          "label": "Take the tea to the Beypore yard",
+          "x": -238,
+          "z": -796,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "act": 1,
+      "name": "Auto-Stand Code",
+      "playable": true,
+      "status": "playable",
+      "reward": 1300,
+      "brief": "Help Unni settle an argument without hurting anyone.",
+      "steps": [
+        {
+          "kind": "Meet",
+          "label": "Talk to Unni at the auto stand",
+          "x": 214,
+          "z": 215,
+          "actor": 3
+        },
+        {
+          "kind": "Confront",
+          "label": "Stand your ground: E to resolve the argument peacefully",
+          "x": 224,
+          "z": 205,
+          "actor": -1
+        },
+        {
+          "kind": "Meet",
+          "label": "Tell Unni the stand is safe",
+          "x": 214,
+          "z": 215,
+          "actor": 3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "act": 1,
+      "name": "Keys to the Old Girl",
+      "playable": true,
+      "status": "playable",
+      "reward": 1450,
+      "brief": "Find two parts, bring the family car back, then take it to Beypore.",
+      "steps": [
+        {
+          "kind": "Meet",
+          "label": "Ask Moideen about the old family car",
+          "x": -238,
+          "z": -796,
+          "actor": 1
+        },
+        {
+          "kind": "Collect",
+          "label": "Collect the spare fan belt",
+          "x": -230,
+          "z": -787,
+          "actor": -1
+        },
+        {
+          "kind": "Collect",
+          "label": "Collect the battery by the timber shed",
+          "x": -248,
+          "z": -784,
+          "actor": -1
+        },
+        {
+          "kind": "Reach",
+          "label": "Return to the Home driveway",
+          "x": -478,
+          "z": -90,
+          "actor": -1
+        },
+        {
+          "kind": "Drive",
+          "label": "Enter the family car and drive to the yard",
+          "x": -238,
+          "z": -796,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "act": 1,
+      "name": "Rain on SM Street",
+      "playable": true,
+      "status": "playable",
+      "reward": 1600,
+      "brief": "The rain is here. Carry a bookshop parcel through the narrow lanes on foot.",
+      "steps": [
+        {
+          "kind": "Meet",
+          "label": "Collect Divya's bookshop parcel",
+          "x": 132,
+          "z": 114,
+          "actor": 2
+        },
+        {
+          "kind": "OnFoot",
+          "label": "Carry the parcel through the SM Street back alley",
+          "x": 160,
+          "z": 145,
+          "actor": -1
+        },
+        {
+          "kind": "OnFoot",
+          "label": "Deliver the parcel at the market corner on foot",
+          "x": 170,
+          "z": 95,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "act": 1,
+      "name": "The Bookshop Secret",
+      "playable": true,
+      "status": "playable",
+      "reward": 1750,
+      "brief": "A bookshop clue leads to an honest officer at Mananchira.",
+      "steps": [
+        {
+          "kind": "Meet",
+          "label": "Talk privately with Divya at the bookshop",
+          "x": 132,
+          "z": 114,
+          "actor": 2
+        },
+        {
+          "kind": "Reach",
+          "label": "Take the clue to Mananchira Square",
+          "x": -114,
+          "z": 82,
+          "actor": -1
+        },
+        {
+          "kind": "Meet",
+          "label": "Share the clue with Inspector Jayakumar",
+          "x": -114,
+          "z": 82,
+          "actor": 5
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "act": 2,
+      "name": "Midnight Biriyani Run",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 1900,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Midnight Biriyani Run at Paragon",
+          "x": 30,
+          "z": 60,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "act": 2,
+      "name": "Sawdust & Steel",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 2050,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Sawdust & Steel at Kallai River",
+          "x": -238,
+          "z": -610,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "act": 2,
+      "name": "Neon Drift",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 2200,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Neon Drift at Bhat Road",
+          "x": -548,
+          "z": 400,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "act": 2,
+      "name": "Lighthouse Watch",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 2350,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Lighthouse Watch at Lighthouse",
+          "x": -584,
+          "z": -480,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "act": 2,
+      "name": "No One Left Behind",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 2500,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: No One Left Behind at Flood rescue",
+          "x": -260,
+          "z": 400,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "act": 2,
+      "name": "The First Warning",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 2650,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: The First Warning at Mavoor Road",
+          "x": 530,
+          "z": -60,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "act": 3,
+      "name": "Glass Tower Ghost",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 2800,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Glass Tower Ghost at UL CyberPark",
+          "x": 745,
+          "z": 530,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "act": 3,
+      "name": "Double Cross at Dusk",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 2950,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Double Cross at Dusk at Elathur",
+          "x": -220,
+          "z": 620,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "act": 3,
+      "name": "Uru Inferno",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 3100,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Uru Inferno at Beypore yard",
+          "x": -238,
+          "z": -796,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "act": 3,
+      "name": "Silence at the Pier",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 3250,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Silence at the Pier at Moideen",
+          "x": -238,
+          "z": -796,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "act": 3,
+      "name": "The Paragon Whisper",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 3400,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: The Paragon Whisper at Paragon",
+          "x": 30,
+          "z": 60,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "act": 3,
+      "name": "4-Star Coast",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 3550,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: 4-Star Coast at Beach Road",
+          "x": -548,
+          "z": 40,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "act": 4,
+      "name": "Voice of Calicut",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 3700,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Voice of Calicut at SM Street",
+          "x": 170,
+          "z": 95,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "act": 4,
+      "name": "Storm on Kappad",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 3850,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Storm on Kappad at Kappad",
+          "x": -440,
+          "z": 880,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "act": 4,
+      "name": "When the Autos Roared",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 4000,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: When the Autos Roared at Palayam",
+          "x": 214,
+          "z": 215,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "act": 4,
+      "name": "The King of Kallai",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 4150,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: The King of Kallai at Kallai yard",
+          "x": -238,
+          "z": -610,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "act": 4,
+      "name": "Badge on the Table",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 4300,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Badge on the Table at Mananchira",
+          "x": -114,
+          "z": 82,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "act": 4,
+      "name": "Night Before the Storm",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 4450,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Night Before the Storm at Beypore Beach",
+          "x": -515,
+          "z": -705,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "act": 5,
+      "name": "Cutting the Cables",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 4600,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Cutting the Cables at CyberPark Bypass",
+          "x": 720,
+          "z": -160,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "act": 5,
+      "name": "Last Stand at SM Street",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 4750,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Last Stand at SM Street at SM Street",
+          "x": 170,
+          "z": 95,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "act": 5,
+      "name": "Convoy Alert",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 4900,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Convoy Alert at Bypass",
+          "x": 780,
+          "z": 80,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "act": 5,
+      "name": "Nine Bends to Justice",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 5050,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Nine Bends to Justice at Thamarassery Churam",
+          "x": 805,
+          "z": 795,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "act": 5,
+      "name": "Above the Clouds",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 5200,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Above the Clouds at Churam summit",
+          "x": 880,
+          "z": 915,
+          "actor": -1
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "act": 5,
+      "name": "Launch of the Malabar",
+      "playable": false,
+      "status": "scaffold",
+      "reward": 5350,
+      "brief": "Story outline reserved for a future playable act; not an implemented chase/rescue/stealth encounter.",
+      "steps": [
+        {
+          "kind": "Reach",
+          "label": "Scaffold: Launch of the Malabar at Beypore Uru launch",
+          "x": -238,
+          "z": -796,
+          "actor": -1
+        }
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": 0,
+      "name": "Shabeer",
+      "role": "COUSIN / HOMEMATE",
+      "x": -501,
+      "z": -81.3,
+      "model": 10
+    },
+    {
+      "id": 1,
+      "name": "Kallai Moideen",
+      "role": "MENTOR",
+      "x": -238,
+      "z": -796,
+      "model": 11
+    },
+    {
+      "id": 2,
+      "name": "Divya Menon",
+      "role": "HACKER",
+      "x": 132,
+      "z": 114,
+      "model": 7
+    },
+    {
+      "id": 3,
+      "name": "Unni",
+      "role": "AUTO LEADER",
+      "x": 214,
+      "z": 215,
+      "model": 6
+    },
+    {
+      "id": 4,
+      "name": "Ammu",
+      "role": "SULAIMANI STALL",
+      "x": -515,
+      "z": -705,
+      "model": 13
+    },
+    {
+      "id": 5,
+      "name": "Inspector Jayakumar",
+      "role": "POLICE",
+      "x": -114,
+      "z": 82,
+      "model": 8
+    },
+    {
+      "id": 6,
+      "name": "Suresh Cyber Varma",
+      "role": "VILLAIN",
+      "x": 745,
+      "z": 530,
+      "model": 4
+    }
+  ]
+}

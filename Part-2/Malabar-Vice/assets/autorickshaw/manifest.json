@@ -1,0 +1,23 @@
+{
+  "source": "User supplied autorickshaw_3d_model_free.glb",
+  "vertices": 180000,
+  "bounds": [
+    [
+      -0.74578857421875,
+      0,
+      -1.5
+    ],
+    [
+      0.74578857421875,
+      1.9163818359375,
+      1.5
+    ]
+  ],
+  "credit": {
+    "author": "iGauravRajput (https://sketchfab.com/iGauravRajput)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/autorickshaw-3d-model-free-b6434fe6dd1647af83120763767844a8",
+    "title": "Autorickshaw 3d model free"
+  },
+  "optimization": "Meshoptimizer attribute-aware simplification; UV and normals preserved"
+}

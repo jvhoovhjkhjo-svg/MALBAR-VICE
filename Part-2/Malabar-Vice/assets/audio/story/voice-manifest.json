@@ -1,0 +1,90 @@
+{
+  "language": "ml",
+  "source": "AI-generated user-selected Malayalam voices",
+  "voices": {
+    "male": "registered masculine voice; existing clips retained",
+    "female": "registered feminine voice; Divya and Ammu"
+  },
+  "clips": [
+    {
+      "file": "biriyani.mp3",
+      "bytes": 17901
+    },
+    {
+      "file": "exit.mp3",
+      "bytes": 15789
+    },
+    {
+      "file": "female/ammu-greeting.mp3",
+      "bytes": 22029
+    },
+    {
+      "file": "female/biriyani.mp3",
+      "bytes": 20301
+    },
+    {
+      "file": "female/divya-greeting.mp3",
+      "bytes": 24141
+    },
+    {
+      "file": "female/exit.mp3",
+      "bytes": 15021
+    },
+    {
+      "file": "female/mission-2.mp3",
+      "bytes": 19341
+    },
+    {
+      "file": "female/mission-5.mp3",
+      "bytes": 21741
+    },
+    {
+      "file": "female/mission-6.mp3",
+      "bytes": 27021
+    },
+    {
+      "file": "female/progress.mp3",
+      "bytes": 22413
+    },
+    {
+      "file": "female/turf.mp3",
+      "bytes": 22701
+    },
+    {
+      "file": "inspector-mission-6.mp3",
+      "bytes": 39309
+    },
+    {
+      "file": "mission-1.mp3",
+      "bytes": 26253
+    },
+    {
+      "file": "mission-2.mp3",
+      "bytes": 19629
+    },
+    {
+      "file": "mission-3.mp3",
+      "bytes": 20781
+    },
+    {
+      "file": "mission-4.mp3",
+      "bytes": 24333
+    },
+    {
+      "file": "mission-5.mp3",
+      "bytes": 22413
+    },
+    {
+      "file": "mission-6.mp3",
+      "bytes": 26061
+    },
+    {
+      "file": "turf.mp3",
+      "bytes": 20589
+    },
+    {
+      "file": "welcome.mp3",
+      "bytes": 25101
+    }
+  ]
+}

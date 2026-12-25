@@ -1,0 +1,423 @@
+[
+  {
+    "name": "player",
+    "vertices": 13746,
+    "height": 1.78,
+    "source": "../models/CALI HERO.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": null,
+    "buffers": {
+      "bin": [
+        0,
+        604824
+      ],
+      "skin": [
+        604824,
+        439872
+      ],
+      "rig": [
+        1044696,
+        131072
+      ]
+    },
+    "originalSHA256": "f3738d2af993619ce456b6e1c8ea69a811bd190f726e87b6b6d2cd5962fc9494"
+  },
+  {
+    "name": "npc-00",
+    "vertices": 7128,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-00-rigged.glb",
+    "buffers": {
+      "bin": [
+        1175768,
+        313632
+      ],
+      "skin": [
+        1489400,
+        228096
+      ],
+      "rig": [
+        1717496,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-01",
+    "vertices": 5697,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-01-rigged.glb",
+    "buffers": {
+      "bin": [
+        1848568,
+        250668
+      ],
+      "skin": [
+        2099236,
+        182304
+      ],
+      "rig": [
+        2281540,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-02",
+    "vertices": 5166,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-02-rigged.glb",
+    "buffers": {
+      "bin": [
+        2412612,
+        227304
+      ],
+      "skin": [
+        2639916,
+        165312
+      ],
+      "rig": [
+        2805228,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-03",
+    "vertices": 6975,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-03-rigged.glb",
+    "buffers": {
+      "bin": [
+        2936300,
+        306900
+      ],
+      "skin": [
+        3243200,
+        223200
+      ],
+      "rig": [
+        3466400,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-04",
+    "vertices": 7728,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-04-rigged.glb",
+    "buffers": {
+      "bin": [
+        3597472,
+        340032
+      ],
+      "skin": [
+        3937504,
+        247296
+      ],
+      "rig": [
+        4184800,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-05",
+    "vertices": 5085,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-05-rigged.glb",
+    "buffers": {
+      "bin": [
+        4315872,
+        223740
+      ],
+      "skin": [
+        4539612,
+        162720
+      ],
+      "rig": [
+        4702332,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-06",
+    "vertices": 5910,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-06-rigged.glb",
+    "buffers": {
+      "bin": [
+        4833404,
+        260040
+      ],
+      "skin": [
+        5093444,
+        189120
+      ],
+      "rig": [
+        5282564,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-07",
+    "vertices": 4548,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-07-rigged.glb",
+    "buffers": {
+      "bin": [
+        5413636,
+        200112
+      ],
+      "skin": [
+        5613748,
+        145536
+      ],
+      "rig": [
+        5759284,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-08",
+    "vertices": 4632,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-08-rigged.glb",
+    "buffers": {
+      "bin": [
+        5890356,
+        203808
+      ],
+      "skin": [
+        6094164,
+        148224
+      ],
+      "rig": [
+        6242388,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-09",
+    "vertices": 5250,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-09-rigged.glb",
+    "buffers": {
+      "bin": [
+        6373460,
+        231000
+      ],
+      "skin": [
+        6604460,
+        168000
+      ],
+      "rig": [
+        6772460,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-10",
+    "vertices": 4161,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-10-rigged.glb",
+    "buffers": {
+      "bin": [
+        6903532,
+        183084
+      ],
+      "skin": [
+        7086616,
+        133152
+      ],
+      "rig": [
+        7219768,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-11",
+    "vertices": 5448,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-11-rigged.glb",
+    "buffers": {
+      "bin": [
+        7350840,
+        239712
+      ],
+      "skin": [
+        7590552,
+        174336
+      ],
+      "rig": [
+        7764888,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-12",
+    "vertices": 4752,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-12-rigged.glb",
+    "buffers": {
+      "bin": [
+        7895960,
+        209088
+      ],
+      "skin": [
+        8105048,
+        152064
+      ],
+      "rig": [
+        8257112,
+        131072
+      ]
+    }
+  },
+  {
+    "name": "npc-13",
+    "vertices": 5103,
+    "height": 1.78,
+    "source": "npc.glb",
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Drive"
+    ],
+    "skeletonJoints": 16,
+    "riggedGLB": "npc-13-rigged.glb",
+    "buffers": {
+      "bin": [
+        8388184,
+        224532
+      ],
+      "skin": [
+        8612716,
+        163296
+      ],
+      "rig": [
+        8776012,
+        131072
+      ]
+    }
+  }
+]

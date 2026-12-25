@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CALIGAMES · Animation Check</title><style>body{margin:0;background:#bfd1df;font:14px system-ui;color:#fff}#game{position:fixed;inset:0;width:100%;height:100%}#inspector{position:fixed;z-index:100;top:12px;left:12px;right:12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:12px;border-radius:16px;background:#102638e8}select,button,a{font:inherit;padding:10px;border-radius:10px;border:1px solid #ffffff66;color:white;background:#264859}a{text-decoration:none}#note{position:fixed;bottom:12px;left:12px;right:12px;text-align:center;color:#173344;font-size:12px}#wait{position:fixed;top:48%;left:20%;right:20%;color:#173344;text-align:center}</style></head><body><div id="wait">Loading rigged characters…</div><script type="module">
+import init,* as wasm from './engine-c7837e3b17c945ad.js';
+import {loadCasualMale} from './casual-male.js?v=1';
+import {loadCharacters} from './characters.js?v=cali-hero-original-1';
+try{
+ // Reuse the original game's required HUD nodes, without running its module script.
+ const original=await fetch('./index.html').then(r=>r.text());
+ const template=new DOMParser().parseFromString(original,'text/html');
+ const canvas=template.getElementById('game');
+ for(const el of [...template.body.children])if(el.tagName!=='SCRIPT'){const copy=el.cloneNode(true);if(copy.id!=='game')copy.style.display='none';document.body.append(copy);}
+ window.__characterPreviewMode=true;await init({module_or_path:'./engine-c7837e3b17c945ad_bg.wasm'});await loadCharacters(wasm);await loadCasualMale(wasm);window.__previewWasm=wasm;
+ document.getElementById('wait').remove();
+ const bar=document.createElement('header');bar.id='inspector';bar.innerHTML='<strong>Animation Check</strong><select id="model">'+['Casual Male',...Array.from({length:14},(_,i)=>'NPC '+String(i+1).padStart(2,'0'))].map((s,i)=>`<option value="${i}">${s}</option>`).join('')+'</select><select id="clip"><option value="0">Idle</option><option value="1" selected>Walk</option><option value="2">Run</option><option value="3">Sit (vehicle placeholder)</option></select><button id="rotate">Rotate ↻</button><button id="pause">Pause</button><a href="./index.html">Play game →</a>';
+ document.body.append(bar);const note=document.createElement('div');note.id='note';note.textContent='Casual Male: original FBX Idle / Walk / Run / Sit · Original outfit and textures · Jump is wired to Space in game';document.body.append(note);
+ let angle=0,paused=false,phase=0,last=performance.now();const periods=[4,.50,.36,4];
+ document.getElementById('rotate').onclick=()=>angle=(angle+1)%4;
+ document.getElementById('pause').onclick=e=>{paused=!paused;e.target.textContent=paused?'Play':'Pause';};
+ function frame(t){const model=Number(document.getElementById('model').value),clip=Number(document.getElementById('clip').value);if(!paused)phase=(phase+Math.min(.05,(t-last)/1000)/periods[clip])%1;last=t;wasm.preview_character(model+angle*15,clip,phase);requestAnimationFrame(frame);}requestAnimationFrame(frame);
+}catch(e){document.getElementById('wait').textContent='Could not load animation preview: '+e;console.error(e);}
+</script></body></html>
