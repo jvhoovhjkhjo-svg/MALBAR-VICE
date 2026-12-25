@@ -1,0 +1,48 @@
+{
+  "parts": [
+    {
+      "byteOffset": 0,
+      "byteLength": 169620,
+      "hub": [
+        0.0,
+        0.6321287751197815,
+        0.0
+      ],
+      "radius": 0.6215254664421082,
+      "front": false
+    },
+    {
+      "byteOffset": 169620,
+      "byteLength": 27984,
+      "hub": [
+        -0.0014348998665809631,
+        0.2628803551197052,
+        0.7970583438873291
+      ],
+      "radius": 0.2628803551197052,
+      "front": true
+    },
+    {
+      "byteOffset": 197604,
+      "byteLength": 16368,
+      "hub": [
+        -0.0007202960550785065,
+        0.2627750039100647,
+        -0.6958834528923035
+      ],
+      "radius": 0.2627750039100647,
+      "front": false
+    }
+  ],
+  "credit": {
+    "author": "00amza (https://sketchfab.com/00amza)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/scooter-vespa-331fbfab505642b78c315e42d1f9229b",
+    "title": "Scooter Vespa"
+  },
+  "dimensions": [
+    0.8627424009127374,
+    1.2536542154478825,
+    2.137071294700995
+  ]
+}

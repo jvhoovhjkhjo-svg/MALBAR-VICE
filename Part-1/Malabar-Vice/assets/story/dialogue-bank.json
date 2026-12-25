@@ -1,0 +1,1217 @@
+{
+  "version": 3,
+  "characters": [
+    {
+      "id": 0,
+      "gender": "male",
+      "greeting": {
+        "text": "വന്നല്ലോ ഫൈസലേ! വീട്ടിൽ എല്ലാവർക്കും സുഖമല്ലേ? ഇരിക്ക്, കുറച്ചു സംസാരിക്കാം.",
+        "audio": "welcome"
+      },
+      "banter": [
+        {
+          "label": "വീട്ടിലെ വിശേഷങ്ങൾ പറയാമോ?",
+          "reply": {
+            "text": "വീടും നാട്ടും ഒന്നു കണ്ടു വരൂ. വൈകുന്നേരം നമുക്കൊരുമിച്ച് ചായ കുടിക്കാം.",
+            "audio": null
+          }
+        },
+        {
+          "label": "ഇന്ന് ടർഫിൽ കളിയുണ്ടോ?",
+          "reply": {
+            "text": "ഇന്ന് രാത്രി ടർഫിൽ കളിയുണ്ട്. കളി കഴിഞ്ഞിട്ട് ഒരു സുലൈമാനിയും കുടിക്കാം!",
+            "audio": "turf"
+          }
+        }
+      ],
+      "exit": {
+        "text": "ശരി, പിന്നെ കാണാം. വരുമ്പോൾ ഒരു സുലൈമാനി വാങ്ങിക്കോ!",
+        "audio": "exit"
+      },
+      "progress": {
+        "text": "പറഞ്ഞ കാര്യം തീർത്തിട്ട് തിരിച്ചു വരൂ. എന്തെങ്കിലും സഹായം വേണമെങ്കിൽ ചോദിച്ചാൽ മതി.",
+        "audio": null
+      }
+    },
+    {
+      "id": 1,
+      "gender": "male",
+      "greeting": {
+        "text": "ഫൈസലേ, വന്നത് നന്നായി. യാർഡിലെ ചേട്ടന്മാർ നിന്നെ അന്വേഷിച്ചിരുന്നു.",
+        "audio": null
+      },
+      "banter": [
+        {
+          "label": "ഉരു പണിയുടെ വിശേഷം എന്താണ്?",
+          "reply": {
+            "text": "മരത്തിന്റെ മണം കേട്ടാൽ തന്നെ ഏത് പണിക്കുള്ളതാണെന്ന് പഴയ ആശാരിമാർ പറയുമായിരുന്നു.",
+            "audio": null
+          }
+        },
+        {
+          "label": "കല്ലായിയിലെ പഴയ കഥ പറയാമോ?",
+          "reply": {
+            "text": "കല്ലായിയുടെ കഥ പുസ്തകത്തിൽ മാത്രം കാണില്ല. ഇവിടെ ജോലി ചെയ്യുന്നവരുടെ കയ്യിലാണ് അതിന്റെ ചരിത്രം.",
+            "audio": null
+          }
+        }
+      ],
+      "exit": {
+        "text": "പതുക്കെ പോ മകനേ. യാർഡിലേക്ക് വരുമ്പോൾ എല്ലാവരെയും ഒന്നു കണ്ടിട്ടു പോ.",
+        "audio": null
+      },
+      "progress": {
+        "text": "പറഞ്ഞ കാര്യം തീർത്തിട്ട് തിരിച്ചു വരൂ. എന്തെങ്കിലും സഹായം വേണമെങ്കിൽ ചോദിച്ചാൽ മതി.",
+        "audio": null
+      }
+    },
+    {
+      "id": 2,
+      "gender": "female",
+      "greeting": {
+        "text": "ഹായ് ഫൈസൽ! പുതിയൊരു പുസ്തകം കിട്ടിയിട്ടുണ്ട്. ഒരു കാര്യം നിന്നോട് പറയാനുമുണ്ട്.",
+        "audio": "female/divya-greeting"
+      },
+      "banter": [
+        {
+          "label": "Bookshop kazhinju Paragon pokamo?",
+          "reply": {
+            "text": "പാരഗണിലെ ബിരിയാണി കഴിച്ചോ? കോഴിക്കോട് വന്നിട്ട് അതു മറക്കരുത് കേട്ടോ!",
+            "audio": "female/biriyani"
+          }
+        },
+        {
+          "label": "Innu turf match kaanaan undo?",
+          "reply": {
+            "text": "ഇന്ന് രാത്രി ടർഫിൽ കളിയുണ്ട്. കളി കഴിഞ്ഞിട്ട് ഒരു സുലൈമാനിയും കുടിക്കാം!",
+            "audio": "female/turf"
+          }
+        }
+      ],
+      "exit": {
+        "text": "ശരി ഫൈസൽ, പിന്നെ കാണാം. സൂക്ഷിച്ചു പോണേ!",
+        "audio": "female/exit"
+      },
+      "progress": {
+        "text": "പറഞ്ഞ കാര്യം തീർത്തിട്ട് തിരിച്ചു വരൂ. എന്തെങ്കിലും സഹായം വേണമെങ്കിൽ ചോദിച്ചാൽ മതി.",
+        "audio": "female/progress"
+      }
+    },
+    {
+      "id": 3,
+      "gender": "male",
+      "greeting": {
+        "text": "ഫൈസലേ! സ്റ്റാൻഡിൽ വന്നിട്ട് ഒരു ചായ കുടിക്കാതെ പോകല്ലേ.",
+        "audio": null
+      },
+      "banter": [
+        {
+          "label": "ഇന്ന് ഓട്ടോ ഓട്ടം എങ്ങനെയുണ്ട്?",
+          "reply": {
+            "text": "രാവിലെ സ്റ്റേഷനിൽ നല്ല ഓട്ടം കിട്ടി. ഉച്ചയ്ക്ക് എല്ലാവരും ഭക്ഷണം കഴിക്കാൻ പോയിരിക്കുകയാണ്.",
+            "audio": null
+          }
+        },
+        {
+          "label": "ഏതു വഴിയിലാണ് തിരക്ക് കുറവ്?",
+          "reply": {
+            "text": "ചെറിയ ഇടവഴിയിൽ പതുക്കെ മതി. നാട്ടുകാർ നടക്കുന്നതും കുട്ടികൾ കളിക്കുന്നതുമൊക്കെ ശ്രദ്ധിക്കണം.",
+            "audio": null
+          }
+        }
+      ],
+      "exit": {
+        "text": "ശരി ചേട്ടാ, എന്തെങ്കിലും ആവശ്യമുണ്ടെങ്കിൽ സ്റ്റാൻഡിൽ വിളിച്ചാൽ മതി.",
+        "audio": null
+      },
+      "progress": {
+        "text": "പറഞ്ഞ കാര്യം തീർത്തിട്ട് തിരിച്ചു വരൂ. എന്തെങ്കിലും സഹായം വേണമെങ്കിൽ ചോദിച്ചാൽ മതി.",
+        "audio": null
+      }
+    },
+    {
+      "id": 4,
+      "gender": "female",
+      "greeting": {
+        "text": "ഫൈസലേ, ഒരു സുലൈമാനി എടുക്കട്ടെ? കടൽക്കാറ്റ് കൊണ്ടിട്ട് ഇവിടെ ഇരുന്നോളൂ.",
+        "audio": "female/ammu-greeting"
+      },
+      "banter": [
+        {
+          "label": "Biriyani kazhinju Sulaimani alle?",
+          "reply": {
+            "text": "പാരഗണിലെ ബിരിയാണി കഴിച്ചോ? കോഴിക്കോട് വന്നിട്ട് അതു മറക്കരുത് കേട്ടോ!",
+            "audio": "female/biriyani"
+          }
+        },
+        {
+          "label": "Turf kazhinju chayakku varumo?",
+          "reply": {
+            "text": "ഇന്ന് രാത്രി ടർഫിൽ കളിയുണ്ട്. കളി കഴിഞ്ഞിട്ട് ഒരു സുലൈമാനിയും കുടിക്കാം!",
+            "audio": "female/turf"
+          }
+        }
+      ],
+      "exit": {
+        "text": "ശരി ഫൈസൽ, പിന്നെ കാണാം. സൂക്ഷിച്ചു പോണേ!",
+        "audio": "female/exit"
+      },
+      "progress": {
+        "text": "പറഞ്ഞ കാര്യം തീർത്തിട്ട് തിരിച്ചു വരൂ. എന്തെങ്കിലും സഹായം വേണമെങ്കിൽ ചോദിച്ചാൽ മതി.",
+        "audio": "female/progress"
+      }
+    },
+    {
+      "id": 5,
+      "gender": "male",
+      "greeting": {
+        "text": "ഫൈസൽ, സുഖമാണോ? പറയൂ, എന്തെങ്കിലും വിവരം കിട്ടിയോ?",
+        "audio": null
+      },
+      "banter": [
+        {
+          "label": "നഗരത്തിലെ രാത്രി ഡ്യൂട്ടി എങ്ങനെയാണ്?",
+          "reply": {
+            "text": "ആളുകൾ സുരക്ഷിതമായി വീട്ടിലെത്തിയാൽ അതാണ് നല്ല ഡ്യൂട്ടി. രാത്രി ചായ തന്നെയാണ് കൂട്ടുകാരൻ.",
+            "audio": null
+          }
+        },
+        {
+          "label": "പരാതി നൽകാൻ എന്തു ചെയ്യണം?",
+          "reply": {
+            "text": "അറിയാവുന്ന കാര്യങ്ങൾ മാത്രം വ്യക്തമായി പറയൂ. ഊഹങ്ങൾ തെളിവായി ചേർക്കേണ്ട. ബാക്കി ഞങ്ങൾ പരിശോധിക്കാം.",
+            "audio": null
+          }
+        }
+      ],
+      "exit": {
+        "text": "ശരി, സൂക്ഷിച്ചു പോ. എന്തെങ്കിലും പ്രശ്നമുണ്ടെങ്കിൽ ഉടനെ അറിയിക്കണം.",
+        "audio": null
+      },
+      "progress": {
+        "text": "പറഞ്ഞ കാര്യം തീർത്തിട്ട് തിരിച്ചു വരൂ. എന്തെങ്കിലും സഹായം വേണമെങ്കിൽ ചോദിച്ചാൽ മതി.",
+        "audio": null
+      }
+    },
+    {
+      "id": 6,
+      "gender": "male",
+      "greeting": {
+        "text": "ഫൈസൽ, നഗരത്തിൽ നിന്റെ പേര് കേൾക്കുന്നുണ്ട്. എന്താണ് അറിയേണ്ടത്?",
+        "audio": null
+      },
+      "banter": [
+        {
+          "label": "ഈ പദ്ധതിയിൽ നാട്ടുകാർക്ക് എന്തു കിട്ടും?",
+          "reply": {
+            "text": "ഒരു പദ്ധതിയുടെ വില കെട്ടിടത്തിന്റെ ഉയരം കൊണ്ടു മാത്രം അളക്കാൻ പറ്റില്ലെന്ന് നീ പറയുമല്ലോ.",
+            "audio": null
+          }
+        },
+        {
+          "label": "എന്തുകൊണ്ടാണ് ആളുകൾ പരാതി പറയുന്നത്?",
+          "reply": {
+            "text": "നിനക്ക് ചോദ്യങ്ങൾ കൂടുതലാണ്. എല്ലാ ഉത്തരങ്ങളും എളുപ്പമാകണമെന്നില്ല.",
+            "audio": null
+          }
+        }
+      ],
+      "exit": {
+        "text": "പിന്നെ കാണാം ഫൈസൽ. നമുക്ക് ഇനിയും സംസാരിക്കേണ്ടി വരും.",
+        "audio": null
+      },
+      "progress": {
+        "text": "പറഞ്ഞ കാര്യം തീർത്തിട്ട് തിരിച്ചു വരൂ. എന്തെങ്കിലും സഹായം വേണമെങ്കിൽ ചോദിച്ചാൽ മതി.",
+        "audio": null
+      }
+    }
+  ],
+  "missions": [
+    {
+      "id": 1,
+      "name": "First Bus Back",
+      "giver": 0,
+      "question": "Beypore yard-il aare kaananam?",
+      "reply": {
+        "text": "ആദ്യം ബേപ്പൂർ യാർഡിലേക്ക് പോ. മൊയ്തീൻക്ക അവിടെ കാത്തിരിക്കുന്നുണ്ട്. പതുക്കെ പോയാൽ മതി.",
+        "audio": "mission-1"
+      },
+      "topics": [
+        "യാർഡിൽ എന്താണ് ജോലി?",
+        "വീട്ടിലേക്ക് ബസ് കിട്ടിയോ?"
+      ],
+      "steps": [
+        "Beypore yard-il aare kaananam? — Talk to Shabeer inside Home",
+        "Beypore yard-il aare kaananam? — Meet the yard crew at Beypore"
+      ],
+      "completion": {
+        "text": "First Bus Back: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": true,
+      "topicReplies": [
+        {
+          "text": "ഉരു പണിക്കുള്ള സാധനങ്ങൾ ഇറക്കാനാണ് സഹായം വേണ്ടത്. ആദ്യം മൊയ്തീൻക്കയെ കണ്ടാൽ കാര്യങ്ങൾ പറഞ്ഞുതരും.",
+          "audio": null
+        },
+        {
+          "text": "കിട്ടി, പക്ഷേ അവസാനത്തെ സീറ്റായിരുന്നു. വീട്ടിലെത്തിയപ്പോൾ യാത്രയുടെ ക്ഷീണമൊക്കെ പോയി.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Tea & Promises",
+      "giver": 4,
+      "question": "Chaya delivery njan edukkam?",
+      "reply": {
+        "text": "ഈ ചായ യാർഡിലെ ചേട്ടന്മാർക്ക് കൊടുക്കണം. ചൂടാറും മുൻപ് എത്തിക്കണേ!",
+        "audio": "female/mission-2"
+      },
+      "topics": [
+        "ചായ എവിടെ ഏൽപ്പിക്കണം?",
+        "സുലൈമാനിയിൽ നാരങ്ങയുണ്ടോ?"
+      ],
+      "steps": [
+        "Chaya delivery njan edukkam? — Ask Ammu about the tea delivery",
+        "Chaya delivery njan edukkam? — Collect the tea carrier from the stall",
+        "Chaya delivery njan edukkam? — Take the tea to the Beypore yard"
+      ],
+      "completion": {
+        "text": "Tea & Promises: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": true,
+      "topicReplies": [
+        {
+          "text": "യാർഡിലെ മൊയ്തീൻക്കയുടെ അടുത്ത് ഏൽപ്പിച്ചാൽ മതി. എല്ലാവരും ജോലി തീർക്കാനുള്ള തിരക്കിലാണ്.",
+          "audio": null
+        },
+        {
+          "text": "ഉണ്ട്, അല്പം ഇഞ്ചിയും ചേർത്തിട്ടുണ്ട്. പഞ്ചസാര വേണമെങ്കിൽ വേറെ തരാം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Auto-Stand Code",
+      "giver": 3,
+      "question": "Standile tharkkam njan theerkkam?",
+      "reply": {
+        "text": "സ്റ്റാൻഡിൽ ഒരു ചെറിയ തർക്കമുണ്ട്. അടിപിടി വേണ്ട, സംസാരിച്ചു തീർക്കാം.",
+        "audio": "mission-3"
+      },
+      "topics": [
+        "ഓട്ടോ ചേട്ടന്മാർക്ക് എന്താണ് പ്രശ്നം?",
+        "ഇന്ന് സ്റ്റാൻഡിൽ തിരക്കുണ്ടോ?"
+      ],
+      "steps": [
+        "Standile tharkkam njan theerkkam? — Talk to Unni at the auto stand",
+        "Standile tharkkam njan theerkkam? — Stand your ground: E to resolve the argument peacefully",
+        "Standile tharkkam njan theerkkam? — Tell Unni the stand is safe"
+      ],
+      "completion": {
+        "text": "Auto-Stand Code: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": true,
+      "topicReplies": [
+        {
+          "text": "യാത്രക്കാരെ കയറ്റുന്ന കാര്യത്തിൽ തുടങ്ങിയ തർക്കമാണ്. എല്ലാവരെയും കേട്ടാൽ തീർക്കാവുന്നതേയുള്ളൂ.",
+          "audio": null
+        },
+        {
+          "text": "രാവിലെ നല്ല തിരക്കായിരുന്നു. ഇനി വൈകുന്നേരം സ്റ്റേഷനിൽ നിന്ന് ഓട്ടം കിട്ടും.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Keys to the Old Girl",
+      "giver": 1,
+      "question": "Pazhaya carinu ethu parts venam?",
+      "reply": {
+        "text": "പഴയ കാറിന് രണ്ടു സാധനം വേണം. ബെൽറ്റും ബാറ്ററിയും കൊണ്ടുവാ, നമുക്ക് വണ്ടി ശരിയാക്കാം.",
+        "audio": "mission-4"
+      },
+      "topics": [
+        "പാർട്സ് എവിടെ കിട്ടും?",
+        "ഈ കാറിന്റെ പഴയ കഥ പറയാമോ?"
+      ],
+      "steps": [
+        "Pazhaya carinu ethu parts venam? — Ask Moideen about the old family car",
+        "Pazhaya carinu ethu parts venam? — Collect the spare fan belt",
+        "Pazhaya carinu ethu parts venam? — Collect the battery by the timber shed",
+        "Pazhaya carinu ethu parts venam? — Return to the Home driveway",
+        "Pazhaya carinu ethu parts venam? — Enter the family car and drive to the yard"
+      ],
+      "completion": {
+        "text": "Keys to the Old Girl: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": true,
+      "topicReplies": [
+        {
+          "text": "ഷെഡിനരികിൽ ഒരു സ്പെയർ ബെൽറ്റുണ്ട്. ബാറ്ററി മരക്കൂട്ടത്തിന്റെ അടുത്താണ് വെച്ചിരിക്കുന്നത്.",
+          "audio": null
+        },
+        {
+          "text": "ആ വണ്ടിയിൽ എത്ര കല്യാണങ്ങൾക്കും കടൽത്തീരത്തും പോയിട്ടുണ്ടെന്നറിയാമോ? അതുകൊണ്ടാണ് കളയാൻ മനസ്സില്ലാത്തത്.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Rain on SM Street",
+      "giver": 2,
+      "question": "Bookshop parcel njan ethikkatte?",
+      "reply": {
+        "text": "ഈ പൊതി മിഠായിത്തെരുവിലെ കടയിൽ എത്തിക്കണം. ഇടവഴിയിലൂടെ നടന്നു പോയാൽ മതി.",
+        "audio": "female/mission-5"
+      },
+      "topics": [
+        "മഴയിൽ പൊതി നനയില്ലേ?",
+        "തിരക്കില്ലാത്ത ഇടവഴി ഏതാണ്?"
+      ],
+      "steps": [
+        "Bookshop parcel njan ethikkatte? — Collect Divya's bookshop parcel",
+        "Bookshop parcel njan ethikkatte? — Carry the parcel through the SM Street back alley",
+        "Bookshop parcel njan ethikkatte? — Deliver the parcel at the market corner on foot"
+      ],
+      "completion": {
+        "text": "Rain on SM Street: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": true,
+      "topicReplies": [
+        {
+          "text": "പൊതി നന്നായി പൊതിഞ്ഞിട്ടുണ്ട്. എങ്കിലും വെള്ളക്കെട്ടിൽ വെക്കരുത്; ഉള്ളിലെ പുസ്തകങ്ങൾ നനയും.",
+          "audio": null
+        },
+        {
+          "text": "ബുക്ഷോപ്പിന്റെ പിന്നിലെ വഴി പിടിക്കൂ. വാഹനമെടുക്കാതെ നടന്നാൽ തിരക്കിൽ പെടില്ല.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "The Bookshop Secret",
+      "giver": 2,
+      "question": "Pusthakathile soochana enthaanu?",
+      "reply": {
+        "text": "ഈ പുസ്തകത്തിൽ ഒരു സൂചനയുണ്ട്. മാനാഞ്ചിറയിൽ ജയകുമാർ സാറിനെ കണ്ടു സംസാരിക്ക്.",
+        "audio": "female/mission-6"
+      },
+      "topics": [
+        "ജയകുമാർ സാറിനെ വിശ്വസിക്കാമോ?",
+        "പുസ്തകം ആരാണ് കൊണ്ടുവന്നത്?"
+      ],
+      "steps": [
+        "Pusthakathile soochana enthaanu? — Talk privately with Divya at the bookshop",
+        "Pusthakathile soochana enthaanu? — Take the clue to Mananchira Square",
+        "Pusthakathile soochana enthaanu? — Share the clue with Inspector Jayakumar"
+      ],
+      "completion": {
+        "text": "The Bookshop Secret: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": true,
+      "topicReplies": [
+        {
+          "text": "അദ്ദേഹം രേഖ കണ്ടിട്ടേ തീരുമാനിക്കൂ. ഊഹത്തിന് പകരം തെളിവുമായി ചെല്ലണം.",
+          "audio": null
+        },
+        {
+          "text": "പഴയ പുസ്തകങ്ങളുടെ കൂട്ടത്തിൽ കിട്ടിയതാണ്. അതിലെ തീയതിയും ഒപ്പും തമ്മിൽ പൊരുത്തമില്ല.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Midnight Biriyani Run",
+      "giver": 0,
+      "question": "Paragon biriyani runinte plan entha?",
+      "reply": {
+        "text": "പാരഗണിൽ നിന്ന് പൊതികൾ വാങ്ങണം. രാത്രി ജോലി ചെയ്യുന്നവർക്കാണ് ഭക്ഷണം. ധൃതി കൂട്ടാതെ എല്ലാവർക്കും ചൂടോടെ എത്തിക്കണം.",
+        "audio": null
+      },
+      "topics": [
+        "എത്ര പൊതികളാണ്?",
+        "രാത്രിയിലെ അവസാന ഡെലിവറി എവിടെയാണ്?"
+      ],
+      "steps": [
+        "Paragon biriyani runinte plan entha? — Scaffold: Midnight Biriyani Run at Paragon"
+      ],
+      "completion": {
+        "text": "Midnight Biriyani Run: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "പൊതികളുടെ എണ്ണം കടയിൽ കുറിച്ചുവെച്ചിട്ടുണ്ട്. കൊണ്ടുപോകുമ്പോൾ പേരും സ്ഥലവും ഒത്തു നോക്കണം.",
+          "audio": null
+        },
+        {
+          "text": "അവസാനത്തെ പൊതി രാത്രി കാവലിരിക്കുന്ന ചേട്ടനാണ്. അദ്ദേഹത്തെ മറക്കരുത്.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Sawdust & Steel",
+      "giver": 1,
+      "question": "Kallai yardile kanakku nokkatte?",
+      "reply": {
+        "text": "കല്ലായി യാർഡിലെ മരത്തിന്റെ കണക്ക് പൊരുത്തപ്പെടുന്നില്ല. തൊഴിലാളികളെ സംശയിക്കരുത്. പഴയ രസീതും പുതിയ കണക്കും ഒത്തു നോക്കാം.",
+        "audio": null
+      },
+      "topics": [
+        "രസീതുകൾ ആരുടെ കയ്യിലാണ്?",
+        "മരപ്പണിക്കാരോട് സംസാരിക്കാമോ?"
+      ],
+      "steps": [
+        "Kallai yardile kanakku nokkatte? — Scaffold: Sawdust & Steel at Kallai River"
+      ],
+      "completion": {
+        "text": "Sawdust & Steel: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "പഴയ രസീതുകൾ ഓഫീസിലെ ഫയലിലുണ്ട്. പകർപ്പെടുത്തിട്ട് ഒറിജിനൽ തിരികെ വെക്കണം.",
+          "audio": null
+        },
+        {
+          "text": "തീർച്ചയായും. പണി കഴിഞ്ഞുള്ള ഇടവേളയിൽ സംസാരിച്ചാൽ അവരുടെ സമയം നഷ്ടപ്പെടില്ല.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Neon Drift",
+      "giver": 3,
+      "question": "Bhat Road race enthinu?",
+      "reply": {
+        "text": "ഭട്ട് റോഡിലെ മത്സരത്തിലൂടെ ഒരു ബന്ധം കണ്ടെത്താനുണ്ട്. പക്ഷേ പൊതുവഴിയിലെ ആളുകളുടെ സുരക്ഷയാണ് ആദ്യം. ജയത്തേക്കാൾ വിവരം പ്രധാനമാണ്.",
+        "audio": null
+      },
+      "topics": [
+        "മത്സരത്തിലെ ആളെ എങ്ങനെ തിരിച്ചറിയും?",
+        "കടൽക്കാറ്റ് ശക്തമാണോ?"
+      ],
+      "steps": [
+        "Bhat Road race enthinu? — Scaffold: Neon Drift at Bhat Road"
+      ],
+      "completion": {
+        "text": "Neon Drift: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "പറഞ്ഞ അടയാളവും വാഹനത്തിന്റെ നമ്പറും ഒത്തു നോക്കൂ. തോന്നിയ ആളെ പിന്തുടരേണ്ട.",
+          "audio": null
+        },
+        {
+          "text": "കടൽക്കാറ്റ് ഉണ്ട്. മഴ പെയ്താൽ മത്സരം മാറ്റിവെക്കുന്നതാണ് നല്ലത്.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Lighthouse Watch",
+      "giver": 5,
+      "question": "Lighthouse watch evide nilkkanam?",
+      "reply": {
+        "text": "ലൈറ്റ്ഹൗസിനരികിൽ അസാധാരണമായൊരു ബോട്ട് കാണുന്നുണ്ട്. അകലത്തിൽ നിന്ന് സമയം കുറിച്ചുവെക്കൂ. തെളിവില്ലാതെ ആരെയും തടയരുത്.",
+        "audio": null
+      },
+      "topics": [
+        "ബോട്ടിന്റെ അടയാളം എന്താണ്?",
+        "രാത്രി കാവലിന് ആരുണ്ട്?"
+      ],
+      "steps": [
+        "Lighthouse watch evide nilkkanam? — Scaffold: Lighthouse Watch at Lighthouse"
+      ],
+      "completion": {
+        "text": "Lighthouse Watch: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "ബോട്ടിന്റെ നിറവും വരവിന്റെ സമയവുമാണ് അറിയുന്നത്. അകലെ നിന്ന് ഉറപ്പാക്കാം.",
+          "audio": null
+        },
+        {
+          "text": "കാവൽക്കാരനോട് മുൻകൂട്ടി പറഞ്ഞിട്ടുണ്ട്. സംശയകരമായ കാര്യം കണ്ടാൽ അദ്ദേഹത്തെ അറിയിക്കണം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "No One Left Behind",
+      "giver": 4,
+      "question": "Vellappokkathil aare rakshikkanam?",
+      "reply": {
+        "text": "വെള്ളം കയറിയ വീട്ടിൽ വയോധികരും കുട്ടികളുമുണ്ട്. ആദ്യം സുരക്ഷിതമായ വഴി ഉറപ്പാക്കണം. ആരെയും ഒറ്റയ്ക്ക് പിന്നിൽ വിടരുത്.",
+        "audio": null
+      },
+      "topics": [
+        "സുരക്ഷിതമായ ഇടം എവിടെയാണ്?",
+        "മരുന്നും കുടിവെള്ളവും ഉണ്ടോ?"
+      ],
+      "steps": [
+        "Vellappokkathil aare rakshikkanam? — Scaffold: No One Left Behind at Flood rescue"
+      ],
+      "completion": {
+        "text": "No One Left Behind: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "സ്കൂൾ കെട്ടിടത്തിലാണ് താൽക്കാലിക ക്യാമ്പ്. ആദ്യം അവിടേക്കുള്ള വഴി പരിശോധിക്കണം.",
+          "audio": null
+        },
+        {
+          "text": "ക്യാമ്പിൽ മരുന്നുണ്ട്. സഹായം കൊണ്ടുപോകുമ്പോൾ ആവശ്യമുള്ളവയുടെ പട്ടിക ചോദിക്കാം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "The First Warning",
+      "giver": 3,
+      "question": "Mavoor Roadil enthu sambhavichu?",
+      "reply": {
+        "text": "മാവൂർ റോഡിൽ ഓട്ടോക്കാരെ ചിലർ ഭീഷണിപ്പെടുത്തി. എല്ലാവരെയും ഒരുമിച്ചു നിർത്താം. ഭയത്തിന് പകരം തെളിവും സാക്ഷികളും വേണം.",
+        "audio": null
+      },
+      "topics": [
+        "പരാതി കൊടുത്തോ?",
+        "പരിക്കേറ്റവർ സുരക്ഷിതരാണോ?"
+      ],
+      "steps": [
+        "Mavoor Roadil enthu sambhavichu? — Scaffold: The First Warning at Mavoor Road"
+      ],
+      "completion": {
+        "text": "The First Warning: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "സ്റ്റാൻഡിലെ പ്രതിനിധികൾ പരാതി നൽകിയിട്ടുണ്ട്. കൂടുതൽ സാക്ഷിവിവരം കിട്ടിയാൽ അറിയിക്കണം.",
+          "audio": null
+        },
+        {
+          "text": "എല്ലാവരും സുരക്ഷിതരാണ്. ചികിത്സ വേണ്ടവരെ ആശുപത്രിയിൽ എത്തിച്ചു.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Glass Tower Ghost",
+      "giver": 2,
+      "question": "CyberPark file evide aanu?",
+      "reply": {
+        "text": "സൈബർപാർക്കിലെ കെട്ടിടക്കരാറിൽ ഒളിപ്പിച്ച പേരുകളുണ്ട്. രേഖയുടെ പകർപ്പ് സംരക്ഷിക്കണം. ആരുടെയും സ്വകാര്യ അക്കൗണ്ടിൽ കടക്കേണ്ട, ലഭിച്ച തെളിവ് മതി.",
+        "audio": null
+      },
+      "topics": [
+        "രേഖ നിയമപരമായി കിട്ടിയതാണോ?",
+        "പകർപ്പ് ആരെ ഏൽപ്പിക്കണം?"
+      ],
+      "steps": [
+        "CyberPark file evide aanu? — Scaffold: Glass Tower Ghost at UL CyberPark"
+      ],
+      "completion": {
+        "text": "Glass Tower Ghost: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "അനുമതിയോടെ ലഭിച്ച രേഖയാണ്. അതിന്റെ ഉറവിടവും തീയതിയും കൂടി സൂക്ഷിച്ചിട്ടുണ്ട്.",
+          "audio": null
+        },
+        {
+          "text": "രേഖകൾ ഇൻസ്പെക്ടറെ ഏൽപ്പിക്കാം. മറ്റൊരു പകർപ്പ് സുരക്ഷിതമായി വെക്കണം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Double Cross at Dusk",
+      "giver": 5,
+      "question": "Elathurile meeting vishwasikkamo?",
+      "reply": {
+        "text": "എലത്തൂരിലെ കൂടിക്കാഴ്ച അവസാന നിമിഷം മാറ്റിയിട്ടുണ്ട്. ആരോ വിവരം ചോർത്തുന്നു. കൂട്ടുകാരെ സംശയിക്കുന്നതിന് മുൻപ് സന്ദേശത്തിലെ സമയം പരിശോധിക്കാം.",
+        "audio": null
+      },
+      "topics": [
+        "പുതിയ സ്ഥലം ആരാണ് പറഞ്ഞത്?",
+        "നമ്മുടെ ആളുകൾ സുരക്ഷിതരാണോ?"
+      ],
+      "steps": [
+        "Elathurile meeting vishwasikkamo? — Scaffold: Double Cross at Dusk at Elathur"
+      ],
+      "completion": {
+        "text": "Double Cross at Dusk: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "അതേ നമ്പറിൽ നിന്നാണ് സന്ദേശം വന്നത്. പക്ഷേ സമയം മാറ്റിയ കാര്യം നേരിട്ട് സ്ഥിരീകരിച്ചിട്ടില്ല.",
+          "audio": null
+        },
+        {
+          "text": "എല്ലാവരോടും ഒറ്റയ്ക്ക് പോകേണ്ടെന്ന് പറഞ്ഞിട്ടുണ്ട്. ആദ്യം വിവരം ഉറപ്പാക്കാം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Uru Inferno",
+      "giver": 1,
+      "question": "Uru yardile thee engane anakkam?",
+      "reply": {
+        "text": "ഉരു യാർഡിൽ തീ പടരുന്നു. ആദ്യം ആളുകളെ പുറത്തേക്ക് മാറ്റണം. അഗ്നിരക്ഷാസേനയ്ക്ക് വഴി തുറക്കൂ; അപകടത്തിലേക്ക് ഒറ്റയ്ക്ക് കയറരുത്.",
+        "audio": null
+      },
+      "topics": [
+        "എല്ലാവരും പുറത്തു വന്നോ?",
+        "ആംബുലൻസിന് വഴി കിട്ടിയോ?"
+      ],
+      "steps": [
+        "Uru yardile thee engane anakkam? — Scaffold: Uru Inferno at Beypore yard"
+      ],
+      "completion": {
+        "text": "Uru Inferno: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "പേരുവിളിച്ച് എണ്ണുകയാണ്. ആരെങ്കിലും കാണാനില്ലെങ്കിൽ അഗ്നിരക്ഷാസേനയെ അറിയിക്കണം.",
+          "audio": null
+        },
+        {
+          "text": "ഗേറ്റിനുമുന്നിലെ വാഹനങ്ങൾ മാറ്റിയിട്ടുണ്ട്. ആംബുലൻസിന് വഴി തുറന്നിരിക്കണം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Silence at the Pier",
+      "giver": 1,
+      "question": "Moideenikka, enthina ee mounam?",
+      "reply": {
+        "text": "ആ ഉരു വെറും മരമല്ല ഫൈസലേ. ഒരുപാട് കുടുംബങ്ങളുടെ ജീവിതമാണ്. നഷ്ടപ്പെട്ടത് തിരിച്ചു പണിയാം; നമ്മുടെ ഐക്യം നഷ്ടപ്പെടരുത്.",
+        "audio": null
+      },
+      "topics": [
+        "യാർഡ് വീണ്ടും തുറക്കുമോ?",
+        "ചേട്ടന്മാർക്ക് എന്ത് സഹായം വേണം?"
+      ],
+      "steps": [
+        "Moideenikka, enthina ee mounam? — Scaffold: Silence at the Pier at Moideen"
+      ],
+      "completion": {
+        "text": "Silence at the Pier: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "തുറക്കും മകനേ. ആദ്യം തൊഴിലാളികളുടെ വീടുകളിലെ കാര്യങ്ങൾ ശരിയാക്കണം. പിന്നെ നമുക്ക് ഒരുമിച്ച് പണിയാം.",
+          "audio": null
+        },
+        {
+          "text": "ഇപ്പോൾ വേണ്ടത് ഭക്ഷണവും വിശ്രമവും കരുതലുമാണ്. വലിയ വാഗ്ദാനം വേണ്ട; കൂടെ നിന്നാൽ മതി.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "The Paragon Whisper",
+      "giver": 0,
+      "question": "Paragonile sandesham aarudethaanu?",
+      "reply": {
+        "text": "പാരഗണിൽ ഒരാൾ പ്രധാനപ്പെട്ട വിവരം നൽകാമെന്ന് പറഞ്ഞിട്ടുണ്ട്. തിരക്കിനിടെ ആരെയും ഭയപ്പെടുത്തരുത്. അദ്ദേഹത്തിന്റെ സമ്മതത്തോടെ സുരക്ഷിതമായി സംസാരിക്കൂ.",
+        "audio": null
+      },
+      "topics": [
+        "തിരിച്ചറിയാൻ അടയാളമുണ്ടോ?",
+        "സാക്ഷിക്ക് സംരക്ഷണം കിട്ടുമോ?"
+      ],
+      "steps": [
+        "Paragonile sandesham aarudethaanu? — Scaffold: The Paragon Whisper at Paragon"
+      ],
+      "completion": {
+        "text": "The Paragon Whisper: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "അദ്ദേഹം തന്നെ പരിചയപ്പെടുത്തും. മറ്റാരുടെയും മുന്നിൽ പേര് വിളിക്കേണ്ട.",
+          "audio": null
+        },
+        {
+          "text": "സംസാരിക്കുന്നതിന് മുൻപ് അദ്ദേഹത്തിന്റെ ആശങ്കകൾ കേൾക്കാം. ആവശ്യമെങ്കിൽ പൊലീസിന്റെ സഹായം തേടാം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "4-Star Coast",
+      "giver": 5,
+      "question": "Coast vazhi rakshappedano?",
+      "reply": {
+        "text": "കടൽത്തീരത്തെ വഴി തിരക്കേറിയതാണ്. ആളുകളെ അപകടത്തിലാക്കാതെ വാഹനം സുരക്ഷിതമായി നിർത്തൂ. ബാക്കി കാര്യം ഞാൻ നിയമപരമായി കൈകാര്യം ചെയ്യാം.",
+        "audio": null
+      },
+      "topics": [
+        "സുരക്ഷിതമായി നിർത്താൻ എവിടെയുണ്ട്?",
+        "സാക്ഷികൾ കൂടെയുണ്ടോ?"
+      ],
+      "steps": [
+        "Coast vazhi rakshappedano? — Scaffold: 4-Star Coast at Beach Road"
+      ],
+      "completion": {
+        "text": "4-Star Coast: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "വെളിച്ചമുള്ള പൊതുസ്ഥലത്ത് വാഹനം നിർത്തൂ. നടപ്പാതയും കടവാതിലും തടയരുത്.",
+          "audio": null
+        },
+        {
+          "text": "അവർ മറ്റൊരു സുരക്ഷിത വാഹനത്തിലുണ്ട്. എല്ലാവരും എവിടെയാണെന്ന് അറിയിച്ചിട്ടുണ്ട്.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Voice of Calicut",
+      "giver": 2,
+      "question": "Calicutinte shabdam engane ethikkam?",
+      "reply": {
+        "text": "മിഠായിത്തെരുവിലെ കടക്കാരുടെ അനുഭവങ്ങൾ അവരുടെ സമ്മതത്തോടെ ശേഖരിക്കാം. ആരുടെയും മുഖമോ പേരോ അനുമതിയില്ലാതെ പ്രസിദ്ധീകരിക്കരുത്.",
+        "audio": null
+      },
+      "topics": [
+        "ആദ്യമായി ആരോട് സംസാരിക്കണം?",
+        "മലയാളത്തിൽ കുറിപ്പെടുക്കാമോ?"
+      ],
+      "steps": [
+        "Calicutinte shabdam engane ethikkam? — Scaffold: Voice of Calicut at SM Street"
+      ],
+      "completion": {
+        "text": "Voice of Calicut: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "ആദ്യം സംസാരിക്കാൻ സമ്മതം നൽകിയ കടക്കാരനെ കാണാം. അദ്ദേഹം മറ്റുള്ളവരെ പരിചയപ്പെടുത്തും.",
+          "audio": null
+        },
+        {
+          "text": "മലയാളത്തിൽ തന്നെ എഴുതൂ. വായിച്ചുകേൾപ്പിച്ച് ശരിയാണെന്ന് അവരോട് ഉറപ്പാക്കണം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Storm on Kappad",
+      "giver": 5,
+      "question": "Kappadil nammal enthu nokkanam?",
+      "reply": {
+        "text": "കാപ്പാടിലെ ഗോഡൗണിനെക്കുറിച്ചൊരു വിവരം കിട്ടിയിട്ടുണ്ട്. അതിക്രമിച്ച് കയറാതെ പൊതുവഴിയിൽ നിന്നുള്ള വിവരങ്ങൾ മാത്രം കുറിക്കൂ. അപകടം തോന്നിയാൽ മടങ്ങണം.",
+        "audio": null
+      },
+      "topics": [
+        "അധികൃതരെ അറിയിച്ചോ?",
+        "കാലാവസ്ഥ മോശമാണോ?"
+      ],
+      "steps": [
+        "Kappadil nammal enthu nokkanam? — Scaffold: Storm on Kappad at Kappad"
+      ],
+      "completion": {
+        "text": "Storm on Kappad: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "വിവരം ബന്ധപ്പെട്ട ഉദ്യോഗസ്ഥരെ അറിയിച്ചിട്ടുണ്ട്. അവർ പരിശോധിക്കുന്നതുവരെ അകലത്തിൽ നിൽക്കാം.",
+          "audio": null
+        },
+        {
+          "text": "കടൽക്കാറ്റ് ശക്തമാണ്. മഴ കൂടിയാൽ യാത്ര മാറ്റിവെക്കണം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "When the Autos Roared",
+      "giver": 3,
+      "question": "Auto koottaymayude plan entha?",
+      "reply": {
+        "text": "ഓട്ടോകൾ നിരത്താം, പക്ഷേ ആംബുലൻസിനും നാട്ടുകാർക്കും വഴി തുറന്നിരിക്കണം. നമ്മുടെ പ്രതിഷേധം സമാധാനപരമാണ്. ആരും ഒറ്റയ്ക്കല്ലെന്ന് കാണിക്കാം.",
+        "audio": null
+      },
+      "topics": [
+        "ആംബുലൻസ് വഴി തുറന്നിട്ടുണ്ടോ?",
+        "എത്ര സ്റ്റാൻഡുകൾ കൂടെയുണ്ട്?"
+      ],
+      "steps": [
+        "Auto koottaymayude plan entha? — Scaffold: When the Autos Roared at Palayam"
+      ],
+      "completion": {
+        "text": "When the Autos Roared: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "ആംബുലൻസിന് നടുവിൽ വഴി മാറ്റിവെച്ചിട്ടുണ്ട്. ആരും അതിൽ വാഹനം നിർത്തരുത്.",
+          "audio": null
+        },
+        {
+          "text": "പല സ്റ്റാൻഡുകളും പിന്തുണച്ചിട്ടുണ്ട്. പങ്കെടുക്കാൻ പറ്റാത്തവരും ഭക്ഷണവും വെള്ളവും എത്തിക്കുന്നു.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "The King of Kallai",
+      "giver": 0,
+      "question": "Moideenikkaye engane thirichu konduvaram?",
+      "reply": {
+        "text": "മൊയ്തീൻക്കയെ കണ്ടെത്താനുള്ള വിവരം ലഭിച്ചു. പൊലീസും നാട്ടുകാരും ചേർന്നാണ് പോകുന്നത്. ഏറ്റുമുട്ടലല്ല, അദ്ദേഹത്തെ സുരക്ഷിതമായി തിരിച്ചെത്തിക്കലാണ് ലക്ഷ്യം.",
+        "audio": null
+      },
+      "topics": [
+        "അദ്ദേഹത്തിന് പരിക്കുണ്ടോ?",
+        "കുടുംബത്തെ വിവരം അറിയിച്ചോ?"
+      ],
+      "steps": [
+        "Moideenikkaye engane thirichu konduvaram? — Scaffold: The King of Kallai at Kallai yard"
+      ],
+      "completion": {
+        "text": "The King of Kallai: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "പരിക്കിന്റെ വ്യക്തമായ വിവരം കിട്ടിയിട്ടില്ല. സഹായത്തിന് മെഡിക്കൽ സംഘവും തയ്യാറാണ്.",
+          "audio": null
+        },
+        {
+          "text": "വീട്ടിൽ വിവരം അറിയിച്ചിട്ടുണ്ട്. ഉറപ്പില്ലാത്ത വാർത്ത പറഞ്ഞ് അവരെ ഭയപ്പെടുത്തരുത്.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Badge on the Table",
+      "giver": 5,
+      "question": "Sir, badge meshappurathu vechathenthinu?",
+      "reply": {
+        "text": "ഈ ബാഡ്ജ് അധികാരത്തിനല്ല, ഉത്തരവാദിത്തത്തിനാണ്. തെളിവ് കോടതിയിലെത്തും വരെ ഞാൻ കൂടെയുണ്ടാകും. ആരെയും നിയമത്തിന് പുറത്തു നിർത്തില്ല.",
+        "audio": null
+      },
+      "topics": [
+        "തെളിവിന്റെ പകർപ്പ് സുരക്ഷിതമാണോ?",
+        "സ്റ്റേഷനിലേക്ക് ഒപ്പം വരട്ടേ?"
+      ],
+      "steps": [
+        "Sir, badge meshappurathu vechathenthinu? — Scaffold: Badge on the Table at Mananchira"
+      ],
+      "completion": {
+        "text": "Badge on the Table: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "ഒരു പകർപ്പ് രേഖപ്പെടുത്തി സുരക്ഷിതമായി സൂക്ഷിച്ചിട്ടുണ്ട്. കൈമാറിയ വിവരവും കുറിച്ചിട്ടുണ്ട്.",
+          "audio": null
+        },
+        {
+          "text": "വരാം. യാത്രയുടെ വിവരം സ്റ്റേഷനിൽ അറിയിച്ചശേഷം പുറപ്പെടാം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Night Before the Storm",
+      "giver": 4,
+      "question": "Naalathe divasathinu nammal thayyarano?",
+      "reply": {
+        "text": "നാളെ വലിയ ദിവസമാണ്. ഇന്ന് എല്ലാവരും ഒന്നു വിശ്രമിക്കട്ടെ. ചായയും തീക്കനലും കൂട്ടുകാരും ഉണ്ടെങ്കിൽ ഭയം കുറയും. നീയും എന്തെങ്കിലും കഴിക്ക്.",
+        "audio": null
+      },
+      "topics": [
+        "എല്ലാവരും എത്തിയോ?",
+        "ഒരു സുലൈമാനി കൂടി കിട്ടുമോ?"
+      ],
+      "steps": [
+        "Naalathe divasathinu nammal thayyarano? — Scaffold: Night Before the Storm at Beypore Beach"
+      ],
+      "completion": {
+        "text": "Night Before the Storm: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "വരാനുള്ളവർക്ക് വഴി പറഞ്ഞുകൊടുത്തിട്ടുണ്ട്. ആരെയും ഒറ്റയ്ക്ക് മടങ്ങാൻ വിടില്ല.",
+          "audio": null
+        },
+        {
+          "text": "തീർച്ചയായും. പക്ഷേ ചായ മാത്രം കുടിക്കാതെ എന്തെങ്കിലും കഴിക്കുകയും വേണം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Cutting the Cables",
+      "giver": 2,
+      "question": "Bypassile connection enthaanu?",
+      "reply": {
+        "text": "സൈബർപാർക്ക് ബൈപ്പാസിലെ പൊതുരേഖകളും കരാർ വിവരങ്ങളും ബന്ധിപ്പിക്കണം. ഉപകരണങ്ങളോ കേബിളുകളോ നശിപ്പിക്കേണ്ട; വിവരത്തിന്റെ ബന്ധമാണ് തെളിയിക്കേണ്ടത്.",
+        "audio": null
+      },
+      "topics": [
+        "കരാർ രേഖകൾ എവിടെയുണ്ട്?",
+        "എല്ലാ പകർപ്പുകളും ഒരിടത്താണോ?"
+      ],
+      "steps": [
+        "Bypassile connection enthaanu? — Scaffold: Cutting the Cables at CyberPark Bypass"
+      ],
+      "completion": {
+        "text": "Cutting the Cables: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "അനുമതിയോടെ ലഭിച്ച പൊതു രേഖകളുടെ പകർപ്പുകൾ തയ്യാറാണ്. അവയുടെ തീയതി ഒത്തു നോക്കണം.",
+          "audio": null
+        },
+        {
+          "text": "ഒരേയിടത്ത് മാത്രം വെച്ചിട്ടില്ല. കൈമാറ്റത്തിന്റെ വിവരവും രേഖപ്പെടുത്തിയിട്ടുണ്ട്.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Last Stand at SM Street",
+      "giver": 3,
+      "question": "SM Streetine engane samrakshikkam?",
+      "reply": {
+        "text": "മിഠായിത്തെരുവിലെ ആളുകളെ ആദ്യം സുരക്ഷിതമായി മാറ്റാം. കടകൾ അടയ്ക്കാൻ സഹായിക്കൂ. പ്രതികാരം വേണ്ട, തെരുവ് വീണ്ടും തുറക്കുന്ന ദിവസമാണ് നമ്മുടെ മറുപടി.",
+        "audio": null
+      },
+      "topics": [
+        "കടക്കാരെ അറിയിച്ചോ?",
+        "കുട്ടികൾ സുരക്ഷിതമായിടത്താണോ?"
+      ],
+      "steps": [
+        "SM Streetine engane samrakshikkam? — Scaffold: Last Stand at SM Street at SM Street"
+      ],
+      "completion": {
+        "text": "Last Stand at SM Street: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "കടക്കാരുടെ സംഘത്തോട് പറഞ്ഞിട്ടുണ്ട്. ഓരോ കടയും പരിശോധിച്ച് ആളുകൾ ഇറങ്ങിയെന്ന് ഉറപ്പാക്കാം.",
+          "audio": null
+        },
+        {
+          "text": "കുട്ടികളും മുതിർന്നവരും സുരക്ഷിതമായ സ്ഥലത്താണ്. കുടുംബങ്ങളെ ഒരുമിച്ച് തന്നെ നിർത്തണം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Convoy Alert",
+      "giver": 5,
+      "question": "Convoy varunna vivaram urappaano?",
+      "reply": {
+        "text": "വാഹനനിര വരുന്നതിന്റെ വിവരം പരിശോധിച്ചുകൊണ്ടിരിക്കുന്നു. പൊതുവഴി തടയരുത്. സമയം, നമ്പർ, ദിശ എന്നിവ അധികൃതർക്ക് കൈമാറാം.",
+        "audio": null
+      },
+      "topics": [
+        "ട്രാഫിക് പൊലീസിനെ അറിയിച്ചോ?",
+        "സാധാരണ യാത്രക്കാർക്ക് വഴി ഉണ്ടോ?"
+      ],
+      "steps": [
+        "Convoy varunna vivaram urappaano? — Scaffold: Convoy Alert at Bypass"
+      ],
+      "completion": {
+        "text": "Convoy Alert: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "ട്രാഫിക് വിഭാഗത്തിന് വിവരം കൈമാറിയിട്ടുണ്ട്. നിർദേശം ലഭിക്കുന്നതുവരെ സാധാരണ യാത്ര തുടരട്ടെ.",
+          "audio": null
+        },
+        {
+          "text": "പൊതുഗതാഗതത്തിന് തടസ്സമുണ്ടാക്കരുത്. എല്ലാവരുടെയും സുരക്ഷ പ്രധാനമാണ്.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Nine Bends to Justice",
+      "giver": 1,
+      "question": "Churathile ombathu valavukal kadakkamo?",
+      "reply": {
+        "text": "ചുരത്തിൽ മൂടൽമഞ്ഞുണ്ട്. വളവിനു മുൻപ് വേഗം കുറയ്ക്കണം. ഒരു ജയത്തിനും ഒരു ജീവന്റെ വിലയില്ല. മുകളിലെത്തുമ്പോൾ വിവരം അറിയിക്കൂ.",
+        "audio": null
+      },
+      "topics": [
+        "ബ്രേക്കും ടയറും പരിശോധിച്ചോ?",
+        "മുകളിലെ കാലാവസ്ഥ എങ്ങനെയാണ്?"
+      ],
+      "steps": [
+        "Churathile ombathu valavukal kadakkamo? — Scaffold: Nine Bends to Justice at Thamarassery Churam"
+      ],
+      "completion": {
+        "text": "Nine Bends to Justice: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "ബ്രേക്കും ടയറും ലൈറ്റും പരിശോധിച്ചിട്ടേ കയറാവൂ. സംശയം തോന്നിയാൽ യാത്ര മാറ്റാം.",
+          "audio": null
+        },
+        {
+          "text": "മൂടൽമഞ്ഞ് ഇടയ്ക്കിടെ കൂടുന്നുണ്ട്. മുന്നിലെ വഴി വ്യക്തമായില്ലെങ്കിൽ സുരക്ഷിതമായി നിർത്തണം.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Above the Clouds",
+      "giver": 5,
+      "question": "Sir, ini arrest cheyyaamo?",
+      "reply": {
+        "text": "തെളിവുകൾ രേഖപ്പെടുത്തി. അറസ്റ്റ് നിയമപ്രകാരമായിരിക്കും. സുരേഷിനും പറയാനുള്ളത് പറയാം; നഗരത്തിന് സത്യം അറിയാനുള്ള അവകാശമുണ്ട്.",
+        "audio": null
+      },
+      "topics": [
+        "സാക്ഷിമൊഴി തയ്യാറാണോ?",
+        "എല്ലാവരും സുരക്ഷിതരാണോ?"
+      ],
+      "steps": [
+        "Sir, ini arrest cheyyaamo? — Scaffold: Above the Clouds at Churam summit"
+      ],
+      "completion": {
+        "text": "Above the Clouds: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "സാക്ഷിമൊഴി രേഖപ്പെടുത്തിയിട്ടുണ്ട്. ഓരോ കാര്യത്തിന്റെയും തെളിവ് വേർതിരിച്ച് സൂക്ഷിച്ചിട്ടുണ്ട്.",
+          "audio": null
+        },
+        {
+          "text": "ആളുകളെ അകലെ നിർത്തിയിട്ടുണ്ട്. ആരെയും ഭയപ്പെടുത്താതെയാണ് നടപടികൾ.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Launch of the Malabar",
+      "giver": 1,
+      "question": "Malabar uruvinte launch thudangatte?",
+      "reply": {
+        "text": "ഈ ഉരു നമ്മുടെ എല്ലാവരുടെയും അധ്വാനമാണ്. ഇന്ന് കടലിലേക്ക് പോകുന്നത് ഒരു വള്ളം മാത്രമല്ല, നമ്മുടെ പ്രതീക്ഷയാണ്. പിന്നെ കടൽത്തീരത്തൂടെ ശാന്തമായി ഒരു യാത്ര പോകാം.",
+        "audio": null
+      },
+      "topics": [
+        "ഉരുവിന് ആരാണ് പേരിട്ടത്?",
+        "യാത്രയ്ക്ക് മുമ്പ് ഒരു ചായ കുടിക്കാമോ?"
+      ],
+      "steps": [
+        "Malabar uruvinte launch thudangatte? — Scaffold: Launch of the Malabar at Beypore Uru launch"
+      ],
+      "completion": {
+        "text": "Launch of the Malabar: ഈ ഘട്ടത്തിൽ നീ ഒപ്പമുണ്ടായത് വലിയ സഹായമായി. നമുക്ക് അടുത്ത കാര്യം നോക്കാം.",
+        "audio": null
+      },
+      "playable": false,
+      "topicReplies": [
+        {
+          "text": "യാർഡിലെ എല്ലാവരും ചേർന്നാണ് പേര് തീരുമാനിച്ചത്. ഈ നഗരം നമ്മെ ചേർത്തുനിർത്തിയതിന്റെ ഓർമ്മയ്ക്കാണ് മലബാർ.",
+          "audio": null
+        },
+        {
+          "text": "ചായ കുടിക്കാം. പിന്നെ കടൽത്തീരത്തൂടെ പതുക്കെ പോകാം; ഇന്നൊരു ധൃതിയും വേണ്ട.",
+          "audio": null
+        }
+      ]
+    }
+  ],
+  "voices": {
+    "male": "existing user-selected Malayalam performance",
+    "female": "new user-selected female Malayalam performance",
+    "unrecordedPolicy": "Show text only; never play a different line or wrong-gender placeholder."
+  },
+  "inspectorFinal": {
+    "text": "സൂചന കിട്ടി ഫൈസൽ. ഈ രേഖ ഞാൻ പരിശോധിക്കാം. നീ ചെയ്തത് നഗരത്തിന് വലിയ സഹായമാണ്. ബാക്കി കാര്യങ്ങൾ നിയമപ്രകാരം മുന്നോട്ട് കൊണ്ടുപോകാം.",
+    "audio": "inspector-mission-6"
+  },
+  "standReturn": {
+    "text": "സ്റ്റാൻഡിലെ തർക്കം തീർത്തതിന് നന്ദി ഫൈസലേ. ഇനി ആരും യാത്രക്കാരെ ഭീഷണിപ്പെടുത്തില്ല. എല്ലാവരും കൂടെ നിന്നാൽ ഈ സ്റ്റാൻഡ് നന്നായി പോകും.",
+    "audio": null
+  }
+}

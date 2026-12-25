@@ -1,0 +1,85 @@
+{
+  "name": "Casual Male",
+  "creator": "manoeldarochadeoliveira",
+  "source": "https://www.cgtrader.com/free-3d-models/character/man/casual-male-a791f55a-a87b-4c9b-b731-73214ee78336",
+  "vertices": 13380,
+  "clips": [
+    {
+      "name": "Rig|man_jump_in_place",
+      "duration": 1
+    },
+    {
+      "name": "Rig|man_walk_in_place",
+      "duration": 1.0666667222976685
+    },
+    {
+      "name": "Rig|man_stride_right_root",
+      "duration": 1.5
+    },
+    {
+      "name": "Rig|man_sitting",
+      "duration": 4.599999904632568
+    },
+    {
+      "name": "Rig|t_pose",
+      "duration": 0.03333333507180214
+    },
+    {
+      "name": "Rig|man_stride_left_root",
+      "duration": 1.5
+    },
+    {
+      "name": "Rig|man_walk_right_root",
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "Rig|man_fall",
+      "duration": 0.8333333134651184
+    },
+    {
+      "name": "Rig|man_walk_left_root",
+      "duration": 1.3333333730697632
+    },
+    {
+      "name": "Rig|man_run_in_place",
+      "duration": 0.800000011920929
+    },
+    {
+      "name": "Rig|man_run_root",
+      "duration": 0.800000011920929
+    },
+    {
+      "name": "Rig|man_sit_start",
+      "duration": 1.2666666507720947
+    },
+    {
+      "name": "Rig|man_walk_root_motion",
+      "duration": 1.0666667222976685
+    },
+    {
+      "name": "Rig|man_sit_stand_up",
+      "duration": 0.7666666507720947
+    },
+    {
+      "name": "Rig|man_sit_idle",
+      "duration": 4
+    },
+    {
+      "name": "Rig|man_idle",
+      "duration": 11.633333206176758
+    }
+  ],
+  "activeClips": {
+    "idle": "man_idle",
+    "walk": "man_walk_in_place",
+    "run": "man_run_in_place",
+    "sit": "man_sit_idle",
+    "jump": "man_jump_in_place"
+  },
+  "note": "Original included clothes. Sit clip used as seated placeholder, not a custom driving animation. No punch/talk clip in source.",
+  "runtimePoses": {
+    "auto-pose.bin": "Authored cockpit fit: pelvis at driver seat, hands toward controls, feet above floor",
+    "scooter.bin": "Authored two-bone IK rider pose"
+  },
+  "walkRepair": "Corrected imported left-leg side swing with opposite-chain mirror and closed loop seam"
+}

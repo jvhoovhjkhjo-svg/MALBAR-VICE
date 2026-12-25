@@ -1,0 +1,22 @@
+{
+  "sourceFile": "assets/models/CALI HERO.glb",
+  "sourceSHA256": "f3738d2af993619ce456b6e1c8ea69a811bd190f726e87b6b6d2cd5962fc9494",
+  "sourceBytes": 1458520,
+  "originalVertices": 3325,
+  "originalTriangles": 4582,
+  "embeddedTextureSHA256": "80169d90c139ec131d54e6494feb213b109779410091feb77c2c3d34c8ba0422",
+  "textureSize": [
+    1024,
+    1024
+  ],
+  "uniformScale": 1.7793823097603294,
+  "origin": [
+    1.245737075805664e-05,
+    -0.5000706911087036,
+    0.001184418797492981
+  ],
+  "geometryModified": false,
+  "textureModified": false,
+  "separateRigAuthorized": true,
+  "notes": "Source has no normals/rig/animations. Smooth normals derived from original triangles; vertices, UVs and texture preserved. Uniform world-unit normalization only."
+}

@@ -1,0 +1,114 @@
+{
+  "source": "../models/ksrtc_bus.glb",
+  "credit": {
+    "author": "Meshmill (https://sketchfab.com/Meshmill)",
+    "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+    "source": "https://sketchfab.com/3d-models/ksrtc-bus-ed309d476edc4200925c2cfd887ef6e9",
+    "title": "Ksrtc bus"
+  },
+  "status": "integrated Rust/WebGL bus with six axle-local tyres",
+  "frontAxis": "+Z",
+  "frontOrientationRequiresVisualVerification": false,
+  "length": 10.5,
+  "bodyVertices": 4947,
+  "bodyByteLength": 217668,
+  "bodyBounds": [
+    [
+      -1.2371240854263306,
+      0.4000000059604645,
+      -5.25
+    ],
+    [
+      1.2371240854263306,
+      3.2944135665893555,
+      5.25
+    ]
+  ],
+  "wheels": [
+    {
+      "hub": [
+        -1.13,
+        0.48,
+        3.45
+      ],
+      "radius": 0.48,
+      "front": true,
+      "axleAxis": "X",
+      "localGeometry": true,
+      "byteOffset": 217668,
+      "byteLength": 50688,
+      "vertices": 1152
+    },
+    {
+      "hub": [
+        1.13,
+        0.48,
+        3.45
+      ],
+      "radius": 0.48,
+      "front": true,
+      "axleAxis": "X",
+      "localGeometry": true,
+      "byteOffset": 268356,
+      "byteLength": 50688,
+      "vertices": 1152
+    },
+    {
+      "hub": [
+        -1.13,
+        0.48,
+        -2.08
+      ],
+      "radius": 0.48,
+      "front": false,
+      "axleAxis": "X",
+      "localGeometry": true,
+      "byteOffset": 319044,
+      "byteLength": 50688,
+      "vertices": 1152
+    },
+    {
+      "hub": [
+        -0.89,
+        0.48,
+        -2.08
+      ],
+      "radius": 0.48,
+      "front": false,
+      "axleAxis": "X",
+      "localGeometry": true,
+      "byteOffset": 369732,
+      "byteLength": 50688,
+      "vertices": 1152
+    },
+    {
+      "hub": [
+        1.13,
+        0.48,
+        -2.08
+      ],
+      "radius": 0.48,
+      "front": false,
+      "axleAxis": "X",
+      "localGeometry": true,
+      "byteOffset": 420420,
+      "byteLength": 50688,
+      "vertices": 1152
+    },
+    {
+      "hub": [
+        0.89,
+        0.48,
+        -2.08
+      ],
+      "radius": 0.48,
+      "front": false,
+      "axleAxis": "X",
+      "localGeometry": true,
+      "byteOffset": 471108,
+      "byteLength": 50688,
+      "vertices": 1152
+    }
+  ],
+  "groundY": 0.0
+}

@@ -1,0 +1,947 @@
+{
+  "engine": "engine-c7837e3b17c945ad",
+  "runtime_original_bytes": 47254025,
+  "runtime_release_bytes": 19863492,
+  "files": 134,
+  "lossless_assets_verified": true,
+  "records": [
+    {
+      "source": "CREDITS.html",
+      "output": "CREDITS.html",
+      "raw": 3106,
+      "stored": 3106,
+      "original_sha256": "15146331f41933763948e5f8f4e5278dc22f6dc6df883f11423d556bc73c2ed5"
+    },
+    {
+      "source": "DialogueSystem.js",
+      "output": "DialogueSystem.js",
+      "raw": 8121,
+      "stored": 8121,
+      "original_sha256": "0506fb13da925b76ab445baab3b41f61d89697d7bb4351305e9d6d0816f698af"
+    },
+    {
+      "source": "LOADING-UPDATE.md",
+      "output": "LOADING-UPDATE.md",
+      "raw": 2998,
+      "stored": 2998,
+      "original_sha256": "24ad51037b6069f4624c79e062640ced755837dee9a6b38558e63323e3395b6c"
+    },
+    {
+      "source": "MULTIPLAYER.md",
+      "output": "MULTIPLAYER.md",
+      "raw": 3663,
+      "stored": 3663,
+      "original_sha256": "6dcfd6fc8d8a92582bff1e5ccc5bf1cb23ba3c13c9de98ef42d745e03eebb204"
+    },
+    {
+      "source": "MissionManager.js",
+      "output": "MissionManager.js",
+      "raw": 630,
+      "stored": 630,
+      "original_sha256": "db95f53aef4008eb8762e5eca268c846b5815efb08e9428715ad2143d6a9c9f5"
+    },
+    {
+      "source": "ONLINE-LIVE-UPDATE.md",
+      "output": "ONLINE-LIVE-UPDATE.md",
+      "raw": 6091,
+      "stored": 6091,
+      "original_sha256": "64fed5bc502dfb9651e9c67e7eab66f7277be5c4ec83a85b9a2e96af6dea438d"
+    },
+    {
+      "source": "SURFACES-SHADOWS.md",
+      "output": "SURFACES-SHADOWS.md",
+      "raw": 5189,
+      "stored": 5189,
+      "original_sha256": "99f4bc4baa495ce3f52285905be4824052b6cd3fd56159277cdb2e627e6c1bb2"
+    },
+    {
+      "source": "StoryConversations.js",
+      "output": "StoryConversations.js",
+      "raw": 1976,
+      "stored": 1976,
+      "original_sha256": "0f4ad50bbc94967d5958c4eb35da5cffc8cd98e209fa793dfefb4744b630b896"
+    },
+    {
+      "source": "WEB-REPAIRS.md",
+      "output": "WEB-REPAIRS.md",
+      "raw": 4633,
+      "stored": 4633,
+      "original_sha256": "05a8ce50322642fe2bdd4b72d2f9d3a7eacff8fe6c1875e1493e7c7672d9c0dc"
+    },
+    {
+      "source": "admin.css",
+      "output": "admin.css",
+      "raw": 8242,
+      "stored": 8242,
+      "original_sha256": "4fc97882c92f2bd5e65d9206f3910c2699867aa593f93ec2485c5ea57a7e58c9"
+    },
+    {
+      "source": "admin.js",
+      "output": "admin.js",
+      "raw": 38172,
+      "stored": 38172,
+      "original_sha256": "978336fb04a66cc3e5459449d529989d5ed5734bbfb645404a3b879de2a89d9d"
+    },
+    {
+      "source": "animation-preview.html",
+      "output": "animation-preview.html",
+      "raw": 3264,
+      "stored": 3264,
+      "original_sha256": "13d6a40a88e2fab83d9121480fe3dfe88f1f1c816fc6c6467a0428caabb67e79"
+    },
+    {
+      "source": "asset-fetch.js",
+      "output": "asset-fetch.js",
+      "raw": 50,
+      "stored": 50,
+      "original_sha256": "0992c4ba5ee81b7fbeef9b48f48fcb7c06094450c5c05984412113e9539cfaf8"
+    },
+    {
+      "source": "assets/audio/reactions/SHORT-TRANSCRIPT.md",
+      "output": "assets/audio/reactions/SHORT-TRANSCRIPT.md",
+      "raw": 830,
+      "stored": 830,
+      "original_sha256": "f1dd7cf94ced208a580d0214a4e4a7fba59d955860e27d078680b642f2b18bc2"
+    },
+    {
+      "source": "assets/audio/reactions/TRANSCRIPT.md",
+      "output": "assets/audio/reactions/TRANSCRIPT.md",
+      "raw": 2394,
+      "stored": 2394,
+      "original_sha256": "c3c1bc662696a1c1bd8e98c0369010124c27df5bcd8e872dd3748836749372ab"
+    },
+    {
+      "source": "assets/audio/reactions/bump-1.mp3",
+      "output": "assets/audio/reactions/bump-1.mp3",
+      "raw": 22029,
+      "stored": 22029,
+      "original_sha256": "9e5b583234c0b2f8824b89ad0266106e08b1ca8478eaf38f3af2d1fadd708dd2"
+    },
+    {
+      "source": "assets/audio/reactions/bump-2.mp3",
+      "output": "assets/audio/reactions/bump-2.mp3",
+      "raw": 23469,
+      "stored": 23469,
+      "original_sha256": "935ab258ac9dcbf8cba24df2f10a9ded00a4d3d7e119084166307547cc2f527a"
+    },
+    {
+      "source": "assets/audio/reactions/bump-3.mp3",
+      "output": "assets/audio/reactions/bump-3.mp3",
+      "raw": 25293,
+      "stored": 25293,
+      "original_sha256": "820daf3a8c3debaefc14f6878ec6ae655abece452dab4ad2e6e2d2e7f8c87cb1"
+    },
+    {
+      "source": "assets/audio/reactions/crash-1.mp3",
+      "output": "assets/audio/reactions/crash-1.mp3",
+      "raw": 26829,
+      "stored": 26829,
+      "original_sha256": "e2370d6b1b8a064715d0d27221062bc1bca3d2ff358141b2769e7acf026ad19e"
+    },
+    {
+      "source": "assets/audio/reactions/crash-2.mp3",
+      "output": "assets/audio/reactions/crash-2.mp3",
+      "raw": 26541,
+      "stored": 26541,
+      "original_sha256": "686692e44dcaa7119eff3276ba7f062473039ab79d5c3adcb39960c207365577"
+    },
+    {
+      "source": "assets/audio/reactions/crash-3.mp3",
+      "output": "assets/audio/reactions/crash-3.mp3",
+      "raw": 30189,
+      "stored": 30189,
+      "original_sha256": "463635568b4d5de806f8fad67575f39008a7919192e32dc54d2292d3d4fe4419"
+    },
+    {
+      "source": "assets/audio/reactions/dialogues.json",
+      "output": "assets/audio/reactions/dialogues.json",
+      "raw": 2948,
+      "stored": 2948,
+      "original_sha256": "60469b23ea304abfd92bf529068a46a8af6fc2c23006c9368841ae41c730280b"
+    },
+    {
+      "source": "assets/audio/reactions/hijack-1.mp3",
+      "output": "assets/audio/reactions/hijack-1.mp3",
+      "raw": 23949,
+      "stored": 23949,
+      "original_sha256": "d788f7c8ad2012cd0b4eab34f071eacae53e77c02ffca73b8d0d5e5c553fc17f"
+    },
+    {
+      "source": "assets/audio/reactions/hijack-2.mp3",
+      "output": "assets/audio/reactions/hijack-2.mp3",
+      "raw": 27501,
+      "stored": 27501,
+      "original_sha256": "b75454f2004caf6db56f85eed1a662b65677f044d85e5101dd8e2f2fdabb765e"
+    },
+    {
+      "source": "assets/audio/reactions/honk-1.mp3",
+      "output": "assets/audio/reactions/honk-1.mp3",
+      "raw": 20973,
+      "stored": 20973,
+      "original_sha256": "c92d2bcffff37d86cdf7846c7cf36e425fb49884c5ced3fe18d2963ecde4209a"
+    },
+    {
+      "source": "assets/audio/reactions/honk-2.mp3",
+      "output": "assets/audio/reactions/honk-2.mp3",
+      "raw": 23373,
+      "stored": 23373,
+      "original_sha256": "ab5b9eed3bdefc68cc78e0628aa1b87214dc1e1b86c37bae885a9c8e2a6976f8"
+    },
+    {
+      "source": "assets/audio/reactions/short-ayyo.mp3",
+      "output": "assets/audio/reactions/short-ayyo.mp3",
+      "raw": 5901,
+      "stored": 5901,
+      "original_sha256": "5294d4d0f59799813160c4a36b0f417f48fdfb9481e906a663b05290225f7cf5"
+    },
+    {
+      "source": "assets/audio/reactions/short-dialogues.json",
+      "output": "assets/audio/reactions/short-dialogues.json",
+      "raw": 892,
+      "stored": 892,
+      "original_sha256": "5d50d8149a42e4e15319cdfd0d892363e8b458f767b15df25eb8e1a9ae6ac0e0"
+    },
+    {
+      "source": "assets/audio/reactions/short-drive.mp3",
+      "output": "assets/audio/reactions/short-drive.mp3",
+      "raw": 9453,
+      "stored": 9453,
+      "original_sha256": "4d2af2b1f39cbbde671add581e87720e72bc685eb1305fa93e7b4d2c23d186e8"
+    },
+    {
+      "source": "assets/audio/reactions/short-hijack.mp3",
+      "output": "assets/audio/reactions/short-hijack.mp3",
+      "raw": 10413,
+      "stored": 10413,
+      "original_sha256": "c926348c3d5c40a696c4769a443be4d1e7a99b2d07f87aa3f44cbeadf3dba35f"
+    },
+    {
+      "source": "assets/audio/reactions/short-honk.mp3",
+      "output": "assets/audio/reactions/short-honk.mp3",
+      "raw": 8109,
+      "stored": 8109,
+      "original_sha256": "e62a429b9b3ec28d94348fb1d9ca47c8fdb987e10ad7d7eb28c2af2f3c189c70"
+    },
+    {
+      "source": "assets/audio/reactions/short-insurance.mp3",
+      "output": "assets/audio/reactions/short-insurance.mp3",
+      "raw": 8013,
+      "stored": 8013,
+      "original_sha256": "a7d9379943f9affcdc8c1d211f0d35464df96d645751ef3d82c2d5ae61c2c80a"
+    },
+    {
+      "source": "assets/audio/reactions/short-license.mp3",
+      "output": "assets/audio/reactions/short-license.mp3",
+      "raw": 7533,
+      "stored": 7533,
+      "original_sha256": "c590a7daadfd9f6ba7f56a7cf7c58e7775269b44a17edd36b9cf7fc72294e30d"
+    },
+    {
+      "source": "assets/audio/story/TRANSCRIPT.txt",
+      "output": "assets/audio/story/TRANSCRIPT.txt",
+      "raw": 2258,
+      "stored": 2258,
+      "original_sha256": "453cbcaffb61e4a94dd2610bfa0e1ebec07f2482d2c7058724847a149426d7e6"
+    },
+    {
+      "source": "assets/audio/story/biriyani.mp3",
+      "output": "assets/audio/story/biriyani.mp3",
+      "raw": 17901,
+      "stored": 17901,
+      "original_sha256": "acd6152c0aa494605ff77bf63a860531d2d47d9de39e093ea924ca2809ea1cbd"
+    },
+    {
+      "source": "assets/audio/story/exit.mp3",
+      "output": "assets/audio/story/exit.mp3",
+      "raw": 15789,
+      "stored": 15789,
+      "original_sha256": "819d53c99236e26020af22d3c429dbc5b1b9c6d6d0170de2226af828a50843be"
+    },
+    {
+      "source": "assets/audio/story/female/ammu-greeting.mp3",
+      "output": "assets/audio/story/female/ammu-greeting.mp3",
+      "raw": 22029,
+      "stored": 22029,
+      "original_sha256": "f1a29d5ea493380f57d4d281abfd346821e2e8d9e4e2ba0128ff7ab5d69418d7"
+    },
+    {
+      "source": "assets/audio/story/female/biriyani.mp3",
+      "output": "assets/audio/story/female/biriyani.mp3",
+      "raw": 20301,
+      "stored": 20301,
+      "original_sha256": "e3cb50fcfc2423e86fb04ea5ef4f02961963359588dd867ad386811ef74f743c"
+    },
+    {
+      "source": "assets/audio/story/female/divya-greeting.mp3",
+      "output": "assets/audio/story/female/divya-greeting.mp3",
+      "raw": 24141,
+      "stored": 24141,
+      "original_sha256": "b8c419a2188faae65b1fe7223bf8a325abc93f41134de57c5b47e2d210a5b76c"
+    },
+    {
+      "source": "assets/audio/story/female/exit.mp3",
+      "output": "assets/audio/story/female/exit.mp3",
+      "raw": 15021,
+      "stored": 15021,
+      "original_sha256": "84d8852a90992c4daa0612a1905e4464587b05d56f4e079d9ed75942a1466faf"
+    },
+    {
+      "source": "assets/audio/story/female/mission-2.mp3",
+      "output": "assets/audio/story/female/mission-2.mp3",
+      "raw": 19341,
+      "stored": 19341,
+      "original_sha256": "f034d40bd664425747577f7e8c3fbeb13efb4ca60dd487d66f47e1ff6838f4dd"
+    },
+    {
+      "source": "assets/audio/story/female/mission-5.mp3",
+      "output": "assets/audio/story/female/mission-5.mp3",
+      "raw": 21741,
+      "stored": 21741,
+      "original_sha256": "b4f1681016e0ea9f39108487cc70bff385f7ab36d916636c10a7a856cedc3a9a"
+    },
+    {
+      "source": "assets/audio/story/female/mission-6.mp3",
+      "output": "assets/audio/story/female/mission-6.mp3",
+      "raw": 27021,
+      "stored": 27021,
+      "original_sha256": "c9d251c632e57dbcb9f6f4e9b489f7d7ad3322665c14cc38d0cec7c8bad334bf"
+    },
+    {
+      "source": "assets/audio/story/female/progress.mp3",
+      "output": "assets/audio/story/female/progress.mp3",
+      "raw": 22413,
+      "stored": 22413,
+      "original_sha256": "2135171da3127ad77e04f3e84d08ca6820e76781fde9280c0c1180f6ad3bc070"
+    },
+    {
+      "source": "assets/audio/story/female/turf.mp3",
+      "output": "assets/audio/story/female/turf.mp3",
+      "raw": 22701,
+      "stored": 22701,
+      "original_sha256": "721d32cf0c200332c8bcf373392df633c88be375fab7ec30cb501831aeb59675"
+    },
+    {
+      "source": "assets/audio/story/inspector-mission-6.mp3",
+      "output": "assets/audio/story/inspector-mission-6.mp3",
+      "raw": 39309,
+      "stored": 39309,
+      "original_sha256": "ad6a5916446a04a5ff431d32fc0ad4b8b22e5e02bf628f04b7eda1dd1de16a82"
+    },
+    {
+      "source": "assets/audio/story/mission-1.mp3",
+      "output": "assets/audio/story/mission-1.mp3",
+      "raw": 26253,
+      "stored": 26253,
+      "original_sha256": "5f4824bec18b09f0371ed9174af17a6f3a62fd5ff95283091d21751b5fa9cbfd"
+    },
+    {
+      "source": "assets/audio/story/mission-2.mp3",
+      "output": "assets/audio/story/mission-2.mp3",
+      "raw": 19629,
+      "stored": 19629,
+      "original_sha256": "3297240f53916190c1a80ce586594408b811f07db7bd1334503255bc16a7fe5a"
+    },
+    {
+      "source": "assets/audio/story/mission-3.mp3",
+      "output": "assets/audio/story/mission-3.mp3",
+      "raw": 20781,
+      "stored": 20781,
+      "original_sha256": "cdfdffe86c0c38197991b2b7dc8e950005c5b4c7cec1e1837fc6f64d655121b0"
+    },
+    {
+      "source": "assets/audio/story/mission-4.mp3",
+      "output": "assets/audio/story/mission-4.mp3",
+      "raw": 24333,
+      "stored": 24333,
+      "original_sha256": "a3c8d617581c261a47a9d0c5be749a104f00da339788419539861c31a978fb17"
+    },
+    {
+      "source": "assets/audio/story/mission-5.mp3",
+      "output": "assets/audio/story/mission-5.mp3",
+      "raw": 22413,
+      "stored": 22413,
+      "original_sha256": "cc5777e72d72583620218b17d3f84739742a7dba264cbb8ffc05eb14c38a2775"
+    },
+    {
+      "source": "assets/audio/story/mission-6.mp3",
+      "output": "assets/audio/story/mission-6.mp3",
+      "raw": 26061,
+      "stored": 26061,
+      "original_sha256": "69d88c5aaae4f55c5c713eb6570273361c5f79accdbd373059064d210403d6f0"
+    },
+    {
+      "source": "assets/audio/story/turf.mp3",
+      "output": "assets/audio/story/turf.mp3",
+      "raw": 20589,
+      "stored": 20589,
+      "original_sha256": "1214a6b7b5c826ea343a8bcbee3d69fd45ca98af85fa309be9b6899b5b72efa5"
+    },
+    {
+      "source": "assets/audio/story/voice-manifest.json",
+      "output": "assets/audio/story/voice-manifest.json",
+      "raw": 1599,
+      "stored": 1599,
+      "original_sha256": "fe9043fffcde332c475e7ccdd8f76c1087a3c4799b557a30ecb6111b97945c93"
+    },
+    {
+      "source": "assets/audio/story/welcome.mp3",
+      "output": "assets/audio/story/welcome.mp3",
+      "raw": 25101,
+      "stored": 25101,
+      "original_sha256": "b6091ddbeb98e7324156d66ee24e8cb401f23d1f8361173c7db8be4ac599b88a"
+    },
+    {
+      "source": "assets/autorickshaw/auto.bin",
+      "output": "assets/autorickshaw/auto.bin.gz",
+      "raw": 7920000,
+      "stored": 1587883,
+      "original_sha256": "e572e257b1dce68a64265c59cc68c3565d19cdaabdee8c76c3fbfb745f06712c"
+    },
+    {
+      "source": "assets/autorickshaw/auto.png",
+      "output": "assets/autorickshaw/auto.png",
+      "raw": 1352109,
+      "stored": 1352109,
+      "original_sha256": "36418333808ba4a79e759e985f8d3076d3d4ea12b607e2c37fb180aefe8643f3"
+    },
+    {
+      "source": "assets/autorickshaw/manifest.json",
+      "output": "assets/autorickshaw/manifest.json",
+      "raw": 635,
+      "stored": 635,
+      "original_sha256": "55da3f8bdd267486868d17edadd2a1b0cad7e2643d311b0ec31134ac6eb7f6be"
+    },
+    {
+      "source": "assets/autorickshaw/wheel-parts.json",
+      "output": "assets/autorickshaw/wheel-parts.json",
+      "raw": 1827,
+      "stored": 1827,
+      "original_sha256": "8bb0941b0e2a7dcb530f006d2ce0f47448635aefdab9ad99d794f899a4698cf9"
+    },
+    {
+      "source": "assets/billboards.json",
+      "output": "assets/billboards.json",
+      "raw": 88,
+      "stored": 88,
+      "original_sha256": "3591036b7af3c8fdfbb77f45b0dd598f83b4eccebc3892cadcd612b158480a40"
+    },
+    {
+      "source": "assets/bus/ksrtc-axle-v1.bin",
+      "output": "assets/bus/ksrtc-axle-v1.bin.gz",
+      "raw": 521796,
+      "stored": 49208,
+      "original_sha256": "b814fabb72319759fb8121ca70ffb08ba0e3185ba82903ee6c7703467089651e"
+    },
+    {
+      "source": "assets/bus/ksrtc-axle-v1.json",
+      "output": "assets/bus/ksrtc-axle-v1.json",
+      "raw": 2252,
+      "stored": 2252,
+      "original_sha256": "383be5624f3cb15d9d7accaa95a0ba800e0568589601c935e87722998c0ecf70"
+    },
+    {
+      "source": "assets/bus/ksrtc-texture.png",
+      "output": "assets/bus/ksrtc-texture.png",
+      "raw": 234484,
+      "stored": 234484,
+      "original_sha256": "2a7e36de92b4d90037603014c73551c5fec9722806ad1037aba9bac58e082a93"
+    },
+    {
+      "source": "assets/casual-male/albedo.png",
+      "output": "assets/casual-male/albedo.png",
+      "raw": 998692,
+      "stored": 998692,
+      "original_sha256": "dae5158096fed7a363089006147170dfd5fc51735ff84a65c7b3cdd9e4004762"
+    },
+    {
+      "source": "assets/casual-male/auto-pose.bin",
+      "output": "assets/casual-male/auto-pose.bin.gz",
+      "raw": 32768,
+      "stored": 1089,
+      "original_sha256": "f421ff5245236918a041382db5594bbb67267494233869d13741d2cf38b3bc1a"
+    },
+    {
+      "source": "assets/casual-male/frames.bin",
+      "output": "assets/casual-male/frames.bin.gz",
+      "raw": 131072,
+      "stored": 74199,
+      "original_sha256": "7a177c9fd0b70e821f49f6a787d73c28e83bae86c91b7acc6a704212b23831d0"
+    },
+    {
+      "source": "assets/casual-male/jump.bin",
+      "output": "assets/casual-male/jump.bin.gz",
+      "raw": 32768,
+      "stored": 25116,
+      "original_sha256": "2fb607a39a956eed5dd7a45122b6eabbc9d7584863f2579e1ca9e16df9b8f8f4"
+    },
+    {
+      "source": "assets/casual-male/manifest.json",
+      "output": "assets/casual-male/manifest.json",
+      "raw": 2146,
+      "stored": 2146,
+      "original_sha256": "666cd4c0e1e4d4dcee0b03079a8a0f84b7ca527cad1548ab08e6e2891c1cf7a2"
+    },
+    {
+      "source": "assets/casual-male/scooter.bin",
+      "output": "assets/casual-male/scooter.bin.gz",
+      "raw": 32768,
+      "stored": 1099,
+      "original_sha256": "eab75f3561307296ab11e5a1572bbdfbf8e93423ae3be290e88cd03426cc0191"
+    },
+    {
+      "source": "assets/casual-male/skin.bin",
+      "output": "assets/casual-male/skin.bin.gz",
+      "raw": 428160,
+      "stored": 17968,
+      "original_sha256": "970d4e4e22cff06c078d46f4378d789daba592b5ba7f92789864f8412af3b117"
+    },
+    {
+      "source": "assets/casual-male/vertices.bin",
+      "output": "assets/casual-male/vertices.bin.gz",
+      "raw": 588720,
+      "stored": 104446,
+      "original_sha256": "24393de7c637b5c4f23be634140e30f5e2ef0b24f9ccf6d187151e6a95fa4cea"
+    },
+    {
+      "source": "assets/characters/cali-hero.json",
+      "output": "assets/characters/cali-hero.json",
+      "raw": 756,
+      "stored": 756,
+      "original_sha256": "f726891f8c11677b60d0cf3b0983e670d6e24c4e5680c91e7ce4db5c1529d98a"
+    },
+    {
+      "source": "assets/characters/characters.bin",
+      "output": "assets/characters/characters.bin.gz",
+      "raw": 8907084,
+      "stored": 1240867,
+      "original_sha256": "576e4ae74112228e8fd0d81bc9e6e71d648e6240fafeddb3b0b823f83d528d1c"
+    },
+    {
+      "source": "assets/characters/manifest.json",
+      "output": "assets/characters/manifest.json",
+      "raw": 6612,
+      "stored": 6612,
+      "original_sha256": "18344c6f237a2fece4eb851e40b10a826196d158ba78c9ae4c540399d08893f2"
+    },
+    {
+      "source": "assets/characters/npc-textures.png",
+      "output": "assets/characters/npc-textures.png",
+      "raw": 2642183,
+      "stored": 2642183,
+      "original_sha256": "fa7e6cbb5cee0ca9d1dcb96a473de421dc519ba5210d41562896f1f63bfed9bf"
+    },
+    {
+      "source": "assets/characters/player-override.json",
+      "output": "assets/characters/player-override.json",
+      "raw": 315,
+      "stored": 315,
+      "original_sha256": "ac3c936018baad6931e7f170422bc376b4827db4172d703616ba8fde688cc4fb"
+    },
+    {
+      "source": "assets/characters/player-punch-v1.bin",
+      "output": "assets/characters/player-punch-v1.bin.gz",
+      "raw": 32768,
+      "stored": 6862,
+      "original_sha256": "76e516a4d40cb73c7ba39ae6d0da0e6d4f0c767a000ca41ff0acd5938c01c7f6"
+    },
+    {
+      "source": "assets/characters/player.png",
+      "output": "assets/characters/player.png",
+      "raw": 1335684,
+      "stored": 1335684,
+      "original_sha256": "80169d90c139ec131d54e6494feb213b109779410091feb77c2c3d34c8ba0422"
+    },
+    {
+      "source": "assets/characters/talking-v1.bin",
+      "output": "assets/characters/talking-v1.bin.gz",
+      "raw": 491520,
+      "stored": 56474,
+      "original_sha256": "4255d5ac0da56861b854473892fbe18a8880aaf65f2858c2db86dc4e2707b50e"
+    },
+    {
+      "source": "assets/city-pack/CREDITS.md",
+      "output": "assets/city-pack/CREDITS.md",
+      "raw": 852,
+      "stored": 852,
+      "original_sha256": "5207298c35094bbbdbaa5b8754d78a57c3e7b83c2b2dd9bde37ebc8f4f7b681d"
+    },
+    {
+      "source": "assets/city-pack/geometry.bin",
+      "output": "assets/city-pack/geometry.bin.gz",
+      "raw": 2950992,
+      "stored": 351244,
+      "original_sha256": "bc9cc359f08253ef1f59f53e6c53cf054b5152e26569ae19c82c1e008505e3cb"
+    },
+    {
+      "source": "assets/city-pack/manifest.json",
+      "output": "assets/city-pack/manifest.json",
+      "raw": 61437,
+      "stored": 61437,
+      "original_sha256": "f9efa6b3e49f68480d7e4d568c2743c1d3c86e1e186d4e903aea5c85465e0392"
+    },
+    {
+      "source": "assets/city-pack/textures.jpg",
+      "output": "assets/city-pack/textures.jpg",
+      "raw": 2405531,
+      "stored": 2405531,
+      "original_sha256": "0f0e1a2f6caa1903521e9cf4f14bdecacbd01b5f2575d66fea199ddcd5fed1f1"
+    },
+    {
+      "source": "assets/fonts/OFL-Noto-Sans-Malayalam.txt",
+      "output": "assets/fonts/OFL-Noto-Sans-Malayalam.txt",
+      "raw": 4385,
+      "stored": 4385,
+      "original_sha256": "1df18163a0bf60f02131401ba1609df90051f40c4047684dda1c8a2e9586f7f2"
+    },
+    {
+      "source": "assets/fonts/OFL-Poppins.txt",
+      "output": "assets/fonts/OFL-Poppins.txt",
+      "raw": 4385,
+      "stored": 4385,
+      "original_sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573"
+    },
+    {
+      "source": "assets/fonts/font-0.ttf",
+      "output": "assets/fonts/font-0.ttf",
+      "raw": 105608,
+      "stored": 105608,
+      "original_sha256": "d069babb32b90efb3a33302cbbd25ffef95fe9b7652fe608da41fe47b0538af4"
+    },
+    {
+      "source": "assets/fonts/font-1.ttf",
+      "output": "assets/fonts/font-1.ttf",
+      "raw": 105672,
+      "stored": 105672,
+      "original_sha256": "fa61f757a1de1dae02f9b76410cef62cb1fedd069ad6b6cdc7b04540b209162a"
+    },
+    {
+      "source": "assets/fonts/font-2.ttf",
+      "output": "assets/fonts/font-2.ttf",
+      "raw": 105568,
+      "stored": 105568,
+      "original_sha256": "f305d0f525b50454d7bfcdfffda2920ba0bfb560bdb561957ca710cbe101fb62"
+    },
+    {
+      "source": "assets/fonts/font-3.ttf",
+      "output": "assets/fonts/font-3.ttf",
+      "raw": 154628,
+      "stored": 154628,
+      "original_sha256": "cdedb1729acac414ed01744a11da7badb86adf13108e7bd3fa161b9323f7fe54"
+    },
+    {
+      "source": "assets/fonts/font-4.ttf",
+      "output": "assets/fonts/font-4.ttf",
+      "raw": 151516,
+      "stored": 151516,
+      "original_sha256": "dae40ca7b35fe7501bda2e4140a6860b1db47330be5d3c8ab6971fd83a70e9a5"
+    },
+    {
+      "source": "assets/fonts/font-5.ttf",
+      "output": "assets/fonts/font-5.ttf",
+      "raw": 150292,
+      "stored": 150292,
+      "original_sha256": "1984efdda0fbe207d7ac20feac2ba7c2768c92a90094b02a206c9d58cc30ff2e"
+    },
+    {
+      "source": "assets/fonts/font-6.ttf",
+      "output": "assets/fonts/font-6.ttf",
+      "raw": 149072,
+      "stored": 149072,
+      "original_sha256": "5e8a5c3c2a56c3bc1b135645ca9637b9b64dc3fed5fbf85cb5ed144e06bb6d48"
+    },
+    {
+      "source": "assets/fonts/fonts.css",
+      "output": "assets/fonts/fonts.css",
+      "raw": 1158,
+      "stored": 1158,
+      "original_sha256": "9c4fa76a781f8785cc4523409653356ffe626ec4a4f0041a4daad3112ea96154"
+    },
+    {
+      "source": "assets/models/city-source-top.png",
+      "output": "assets/models/city-source-top.png",
+      "raw": 74659,
+      "stored": 74659,
+      "original_sha256": "d03992f8ced1b7472eb3135d3906da799afb1b90983be1444e6d729783bb8a1f"
+    },
+    {
+      "source": "assets/scene.json",
+      "output": "assets/scene.json",
+      "raw": 22,
+      "stored": 22,
+      "original_sha256": "365646856df8127ff3db05567070a6d218df58cfb77010cecd203ffecdf79c5f"
+    },
+    {
+      "source": "assets/scooter/rider-v2.bin",
+      "output": "assets/scooter/rider-v2.bin.gz",
+      "raw": 32768,
+      "stored": 455,
+      "original_sha256": "a0da206ea4edb96a558c82c9cd9a45a47fe7f12208824c3e80b1e3e08d952078"
+    },
+    {
+      "source": "assets/scooter/vespa-axle-v1.bin",
+      "output": "assets/scooter/vespa-axle-v1.bin.gz",
+      "raw": 213972,
+      "stored": 42722,
+      "original_sha256": "5ba00bca82148eeaefc6e697dc7006657c977432e28bcb6b342f5f2e25b6dd37"
+    },
+    {
+      "source": "assets/scooter/vespa.json",
+      "output": "assets/scooter/vespa.json",
+      "raw": 1055,
+      "stored": 1055,
+      "original_sha256": "04a4a73001525b59b4c31d352e20aeaad31150a4ac15d1d13e3fa310a5cca5fd"
+    },
+    {
+      "source": "assets/scooter/vespa.png",
+      "output": "assets/scooter/vespa.png",
+      "raw": 1266865,
+      "stored": 1266865,
+      "original_sha256": "8f8560eb46d9c79ca67f97280de5ae8ee9c6958f862da015542997255c78d4b4"
+    },
+    {
+      "source": "assets/story/VOICE-RECORDING-BACKLOG.json",
+      "output": "assets/story/VOICE-RECORDING-BACKLOG.json",
+      "raw": 46781,
+      "stored": 46781,
+      "original_sha256": "98e3c85be63824c96cd85e884a83ea95756b5ea7c7ff0cbfd48fd80672ee8f71"
+    },
+    {
+      "source": "assets/story/campaign.json",
+      "output": "assets/story/campaign.json",
+      "raw": 17127,
+      "stored": 17127,
+      "original_sha256": "422b7e966580358bb02c56843de653e5cf4ed6ff6d132f85c37ee10018695fae"
+    },
+    {
+      "source": "assets/story/dialogue-bank.json",
+      "output": "assets/story/dialogue-bank.json",
+      "raw": 67312,
+      "stored": 67312,
+      "original_sha256": "c83ef6f7f730ca8e9d7d9c618cb4c5f8925b3cfcd4213b64f9513bf98049e72f"
+    },
+    {
+      "source": "assets/vehicle/CREDITS.md",
+      "output": "assets/vehicle/CREDITS.md",
+      "raw": 609,
+      "stored": 609,
+      "original_sha256": "973c09e63cb384b8dcdaaf1219f84452ce4979704a2212b3a2f01cdbbab3c069"
+    },
+    {
+      "source": "assets/vehicle/fleet-axle-v2.json",
+      "output": "assets/vehicle/fleet-axle-v2.json",
+      "raw": 16869,
+      "stored": 16869,
+      "original_sha256": "015f2505f5d9b454eb68e58fec46134ade56abbb3e518fdc06f227322d479101"
+    },
+    {
+      "source": "assets/vehicle/passenger-cars-axle-v2.bin",
+      "output": "assets/vehicle/passenger-cars-axle-v2.bin.gz",
+      "raw": 9144960,
+      "stored": 2002152,
+      "original_sha256": "c5688b01b9e4a216af5d1e5bbad4730547ecd1a8e9b0ba362e3e71cf60302d71"
+    },
+    {
+      "source": "assets/vehicle/passenger-textures-axle-v2.png",
+      "output": "assets/vehicle/passenger-textures-axle-v2.png",
+      "raw": 1426392,
+      "stored": 1426392,
+      "original_sha256": "7d5b1ad406d918d3e1a69e61fcee89add423d8fa954d2ac3a64be81c16a5fca4"
+    },
+    {
+      "source": "autorickshaw.js",
+      "output": "autorickshaw.js",
+      "raw": 2173,
+      "stored": 2173,
+      "original_sha256": "f840937226fea4ca344dc9a57cbab26def0cf6583a78b6b26f2bca2f25f30717"
+    },
+    {
+      "source": "billboards.js",
+      "output": "billboards.js",
+      "raw": 15750,
+      "stored": 15750,
+      "original_sha256": "ba349aaeeedf2a8d57609d9fedf46d21630a2fc9a5dfc2b39d969ebfe2afbae4"
+    },
+    {
+      "source": "bus.js",
+      "output": "bus.js",
+      "raw": 1529,
+      "stored": 1529,
+      "original_sha256": "cab2c037572d7c4119df5eedc3fa916679e67a23aadb44e966a9815c0f7456e6"
+    },
+    {
+      "source": "casual-male.js",
+      "output": "casual-male.js",
+      "raw": 1767,
+      "stored": 1767,
+      "original_sha256": "97d17735c57b576f87f3a950f53b7471f1eb8712e0435d1d48dc67755a75d668"
+    },
+    {
+      "source": "characters.js",
+      "output": "characters.js",
+      "raw": 2252,
+      "stored": 2252,
+      "original_sha256": "c01b50acf1295d80f43750b5c413f2732654115ab2e8e1f96ec453606bbdce76"
+    },
+    {
+      "source": "cityPack.js",
+      "output": "cityPack.js",
+      "raw": 1621,
+      "stored": 1621,
+      "original_sha256": "b6e740c0e4c3d386c175767a6e30894bc923baa831d5aab1913445a1376d4c65"
+    },
+    {
+      "source": "controls.js",
+      "output": "controls.js",
+      "raw": 7721,
+      "stored": 7721,
+      "original_sha256": "f15287f931dc1360754ec7288ad9a31fad27a5911ec2b4e4566960514d40fa4f"
+    },
+    {
+      "source": "engine-c7837e3b17c945ad.js",
+      "output": "engine-c7837e3b17c945ad.js",
+      "raw": 74236,
+      "stored": 74236,
+      "original_sha256": "31345990974e56fc474ec8eea5e9f7c596f4436478d7352b6b18be7c28d2bf05"
+    },
+    {
+      "source": "engine-c7837e3b17c945ad_bg.wasm",
+      "output": "engine-c7837e3b17c945ad_bg.wasm.gz",
+      "raw": 1786998,
+      "stored": 296797,
+      "original_sha256": "318bc9cd52bbbef0cfdfd82c7533786c00b5491712db6f45b050e54cad4f2bef"
+    },
+    {
+      "source": "gpsRouting.js",
+      "output": "gpsRouting.js",
+      "raw": 5551,
+      "stored": 5551,
+      "original_sha256": "d2704124f83d0182b08b91ac1d683c4ae008959b56fbc21f17da09499fb800d6"
+    },
+    {
+      "source": "index.html",
+      "output": "index.html",
+      "raw": 22791,
+      "stored": 22791,
+      "original_sha256": "ecf8d2598f2e3664095b319f07d0c4a57789640dda199172554cf3881f9933b4"
+    },
+    {
+      "source": "live-world.js",
+      "output": "live-world.js",
+      "raw": 6698,
+      "stored": 6698,
+      "original_sha256": "0ac1646e2cf77770f0b0021cca8ab07268b76c928e7caf2f0728be2d2a311392"
+    },
+    {
+      "source": "live_world_server.py",
+      "output": "live_world_server.py",
+      "raw": 8755,
+      "stored": 8755,
+      "original_sha256": "56d74998cfe57332e6cae4c045414d0a20e885f88c1ce5676afb3e48c7438e79"
+    },
+    {
+      "source": "loading-progress.js",
+      "output": "loading-progress.js",
+      "raw": 5212,
+      "stored": 5212,
+      "original_sha256": "2c31292657cca4c94945d35a5401a6c0adf9dd7dcd0e57edcd15b3ad0c13c905"
+    },
+    {
+      "source": "material-preview.html",
+      "output": "material-preview.html",
+      "raw": 4512,
+      "stored": 4512,
+      "original_sha256": "19e2e66ac1e09e65e64093d9cda20644e2851617b40e2cf70171ef32bc9e035b"
+    },
+    {
+      "source": "mixamoUpgrade.js",
+      "output": "mixamoUpgrade.js",
+      "raw": 10718,
+      "stored": 10718,
+      "original_sha256": "ce42e3011e3f14ee73a929c72a141f9e687ecb4d2310e1cb5775529376816e85"
+    },
+    {
+      "source": "multiplayer-config.js",
+      "output": "multiplayer-config.js",
+      "raw": 204,
+      "stored": 204,
+      "original_sha256": "219ef9107019f06638b466a7067359b814396b32b27c6ccec892b4fec7ffe182"
+    },
+    {
+      "source": "multiplayer-server.py",
+      "output": "multiplayer-server.py",
+      "raw": 5971,
+      "stored": 5971,
+      "original_sha256": "335777fdf1b9831a2ce8ae4a525c9937d293ed6c32594f9c08cce6fe51a1af2c"
+    },
+    {
+      "source": "multiplayer.css",
+      "output": "multiplayer.css",
+      "raw": 4947,
+      "stored": 4947,
+      "original_sha256": "8fecc06a7c8cc4063c43e476f44cb4a02b833e4f03db65ca2ebd3a1f13be6d49"
+    },
+    {
+      "source": "multiplayer.js",
+      "output": "multiplayer.js",
+      "raw": 18261,
+      "stored": 18261,
+      "original_sha256": "10f3c879d8efa667ca9f548aea553778b3d1e5051543b2136520829e0da9b0c1"
+    },
+    {
+      "source": "navigation.js",
+      "output": "navigation.js",
+      "raw": 19890,
+      "stored": 19890,
+      "original_sha256": "e13d24398d3b9ef3547ff0e4ec468f886c52e2db9215b50560082ba60231520b"
+    },
+    {
+      "source": "police.js",
+      "output": "police.js",
+      "raw": 601,
+      "stored": 601,
+      "original_sha256": "32923d5a2444edccb302bd28e81e26a9adde284ab93e417ad7f713044ce3554e"
+    },
+    {
+      "source": "reactions.js",
+      "output": "reactions.js",
+      "raw": 2574,
+      "stored": 2574,
+      "original_sha256": "22eb57bd677f37a625dd34631583d63328484605be876ff385e217680997999d"
+    },
+    {
+      "source": "requirements-multiplayer.txt",
+      "output": "requirements-multiplayer.txt",
+      "raw": 17,
+      "stored": 17,
+      "original_sha256": "3fc4f304b816220cff1286267851ac854e400d500188929ed0759afb3cf72b51"
+    },
+    {
+      "source": "scooter.js",
+      "output": "scooter.js",
+      "raw": 1165,
+      "stored": 1165,
+      "original_sha256": "2143a3e394ea9e64d0b19455f5ad9b1a9cc13bf9be1e82813bd81922be4d985f"
+    },
+    {
+      "source": "style.css",
+      "output": "style.css",
+      "raw": 32283,
+      "stored": 32283,
+      "original_sha256": "3f5c52c865ad37c6635608d842a0e30c4bb466373fd43c3b064c48fb28cf1135"
+    },
+    {
+      "source": "vehicle-materials.js",
+      "output": "vehicle-materials.js",
+      "raw": 1054,
+      "stored": 1054,
+      "original_sha256": "75183472b5ddf1771c94be3949320f62608f4d2844846a1624db42d3f8957035"
+    },
+    {
+      "source": "vehicle.js",
+      "output": "vehicle.js",
+      "raw": 1588,
+      "stored": 1588,
+      "original_sha256": "971b2c644e99a66645d363b29b8f4ca8340ceac465550801760146fe42c27b58"
+    }
+  ]
+}
